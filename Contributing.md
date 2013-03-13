@@ -1,16 +1,16 @@
 Here are a variety of notes about contributing to the TowTruck codebase.  This isn't stuff that applies if you are simply integrating TowTruck in your site.
 
-== Code Style
+## Code Style
 
 [Here is a style document](https://github.com/ianb/javascript).  It's a fork of the [Airbnb](https://github.com/airbnb/javascript) style guide, and maybe takes a little from the [Mozilla style guide](https://developer.mozilla.org/en-US/docs/Developer_Guide/Coding_Style), and then a little of our own opinions.
 
-== Code Cleanliness
+### Code Cleanliness
 
 Please figure out how to get your editor to delete trailing whitespace!  It's a nuisance and creates useless diffs.  Files should also end with a newline.
 
-== TowTruck Patterns
+## TowTruck Patterns
 
-=== Modules
+### Modules
 
 There are [some notes in the style guide](https://github.com/ianb/javascript#modules).  TowTruck uses [requirejs](http://requirejs.org/) for module loading, and the AMD pattern generally.  Each module should go in `app/http/towtruck/public/` and look like:
 
@@ -35,7 +35,7 @@ session = require({context: "towtruck"})("session");
 
 (This form of `require` only works when the module is already loaded, but from the console that's usually the case.)
 
-=== Classes
+### Classes
 
 There is a class factory in `util.Class`.  It supports subclassing, but we haven't used any subclasses yet, and I'm not sure we will.  Look at the implementation if you want to know more.
 
@@ -51,7 +51,7 @@ var instance = MyClass();
 
 The `constructor` function is called when the object is instantiated.  You don't need to use `new` when creating instances, and really you shouldn't (it'll just create an object that'll be thrown away).  MyClass.prototype is what you would expect.
 
-=== `this`
+### `this`
 
 You should understand how `this` is bound, and how that binding is lost.
 
@@ -73,7 +73,7 @@ var MyClass = Class({
 
 Why?  Mostly so that `this` is always called `this`, and you don't have to figure out whether or where there is an alias.
 
-=== Templating
+### Templating
 
 Right now we aren't using any real templating system.  Almost everything is in `app/http/views/interface.html` – and most likely any new markup should also go there.
 
@@ -83,6 +83,6 @@ We try to keep most of the code that actually touches the ui in `ui.js` – thou
 
 You should avoid having text or markup in Javascript, and instead clone templates or hide and show different elements to represent different states.  Occasionally you do need to put markup-related stuff in code (like pixel sizes or other details).  When this is the case leave a comment in both sources (HTML/CSS and JS) pointing to the other location.
 
-=== Async
+### Async
 
 Use [jQuery.Deferred](http://api.jquery.com/category/deferred-object/) when possible.
