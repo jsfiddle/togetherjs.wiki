@@ -53,3 +53,23 @@ As mentioned there are a few TowTruck configuration parameters.  In the future t
     This is an experimental feature **that will probably be removed** (see [#75](https://github.com/mozilla/towtruck/issues/75)).  But if you want to play around you might find it amusing.  This setting should be a jQuery selector, and instead of just *showing* the other person a click, if the element clicked on matches this selector it will trigger an artificial click on the other user's browser.  For example, `TowTruckConfig_cloneClicks = ".tab"`
 
 In the future we expect to include more configuration parameters, specifically so you can customize TowTruck to integrate with your site.  We'd very much like to get [feedback](https://docs.google.com/forms/d/1lVE7JyRo_tjakN0mLG1Cd9X9vseBX9wci153z9JcNEs/viewform) about what specifically in your site you'd like to integrate with TowTruck.
+
+## Start TowTruck Button
+
+The button you add to your site to start TowTruck will typically look like this:
+
+```html
+<button id="start-towtruck" type="button"
+ onclick="TowTruck(this); return false"
+ data-end-towtruck-html="End TowTruck">
+  Start TowTruck
+</button>
+```
+
+1. If you give your button the same `id` across your site, TowTruck will know what the start/end TowTruck button is.
+
+2. `onclick="TowTruck(this); return false"` – this starts TowTruck, and by passing `this` TowTruck knows what button it started from.  This lets it animate out of the button.  It'll also work fine with `document.getElementById("start-towtruck").addEventListener("click", TowTruck, false)`
+
+3. `data-end-towtruck-html` is what TowTruck will insert into the content of the button after it is started.  You can use this to switch Start to End, or whatever language you use.  As a special case "Start TowTruck" is changed to "End TowTruck"
+
+4. The class `towtruck-started` will be added to the button while TowTruck is active.  You might want to use this to style the background color to red to show that it changes to ending the session.
