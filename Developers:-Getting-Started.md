@@ -28,7 +28,7 @@ You could also do something like:
 $(function () {
   $("#start-towtruck").click(TowTruck);
 });
-<script>
+</script>
 ```
 
 You should put the `towtruck.js` script on every page in your site – two people can collaborate across the entire site then.  If you forget it on a page, then if someone visits that page while in a TowTruck session they will essentially go "offline" until they come back to another page that includes `towtruck.js`
