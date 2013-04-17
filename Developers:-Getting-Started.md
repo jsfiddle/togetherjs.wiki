@@ -73,3 +73,7 @@ The button you add to your site to start TowTruck will typically look like this:
 3. `data-end-towtruck-html` is what TowTruck will insert into the content of the button after it is started.  You can use this to switch Start to End, or whatever language you use.  As a special case "Start TowTruck" is changed to "End TowTruck"
 
 4. The class `towtruck-started` will be added to the button while TowTruck is active.  You might want to use this to style the background color to red to show that it changes to ending the session.
+
+## Extending TowTruck For Your Application
+
+See the page [Extending TowTruck](https://github.com/mozilla/towtruck/wiki/Extending-TowTruck)
