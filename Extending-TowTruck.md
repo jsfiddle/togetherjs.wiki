@@ -4,6 +4,17 @@ This page documents some of the ways you can customize the TowTruck experience o
 
 Yeah, we're still working on it.  We're using the [extending](https://github.com/mozilla/towtruck/issues?labels=extending&milestone=&page=1&state=open) label to categorize tickets related to this.
 
+## `TowTruck.reinitialize()`
+
+You can run this to try to reinitialize anything TowTruck initializes on page load.  In particular you can use it if there are new textareas or code editors that should be sync'd, but were added dynamically to the page.  E.g.:
+
+```javascript
+$("#form").append("<textarea>");
+TowTruck.reinitialize();
+```
+
+(We hope with [#70](https://github.com/mozilla/towtruck/issues/70) that this will no longer be necessary.)
+
 ## Getting At The Innards
 
 You can still get at TowTruck, even if you can't rely on the internals not to change underneath you.  (You would be well recommended to deploy your own copy of the client if you do this stuff.)
