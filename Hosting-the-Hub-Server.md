@@ -9,3 +9,7 @@ Once you have the hub installed you need to configure TowTruck to use the hub, l
 ```javascript
 TowTruckConfig_hubBase = "https://myhub.com";
 ```
+
+## Getting a static copy of the client
+
+You may also want a static copy of the client that you can host yourself.  The script `bin/make-static-client` will create a static copy of the client (hardcoding a few parameters).  Use `-h` on that script to see the details.
