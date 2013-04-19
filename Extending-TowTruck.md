@@ -15,6 +15,29 @@ TowTruck.reinitialize();
 
 (We hope with [#70](https://github.com/mozilla/towtruck/issues/70) that this will no longer be necessary.)
 
+## TowTruck events
+
+The `TowTruck` object is an event emitter.  It uses the style of `TowTruck.on("event", handler)`.  The available events:
+
+- `TowTruck.on("ready", function () {})`: emitted when TowTruck is fully started up.
+- `TowTruck.on("close", function () {})`: emitted when TowTruck is closed.  This is *not* emitted when the page simply closes or navigates elsewhere.  It is only closed when TowTruck is specifically stopped.
+
+### Configuring events
+
+Like other configuration, you may not wish to set up these callbacks before `towtruck.js` is loaded.  You can do that with the `"on"` configuration parameter, like:
+
+```js
+TowTruckConfig_on = {
+  ready: function () {}
+};
+```
+
+Or if you want to set things separately you can do:
+
+```js
+TowTruckConfig_on_ready = function () {};
+```
+
 ## Getting At The Innards
 
 You can still get at TowTruck, even if you can't rely on the internals not to change underneath you.  (You would be well recommended to deploy your own copy of the client if you do this stuff.)
@@ -39,7 +62,3 @@ session.hub.on("my-custom-type", function (msg) {
 ```
 
 I.e., `session.send()` and `session.hub.on()`.  As you can see the messages are dispatched based on `msg.type`.  These messages are broadcasted to all other participants.  Note that the messages are *always* sent, even if the other person is at a different URL.  To check if an incoming message comes from a person on the same page as you, check `msg.sameUrl` (`msg.url` shows the actual URL of the other person).
-
-### When is TowTruck loaded?
-
-Check in on [#393](https://github.com/mozilla/towtruck/issues/393)
