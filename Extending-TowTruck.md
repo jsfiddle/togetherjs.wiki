@@ -1,8 +1,8 @@
 This page documents some of the ways you can customize the TowTruck experience on your site.  Especially how you can extend TowTruck to synchronize parts of your application that require special treatment.
 
-## We Haven't Done This Yet
+### We Haven't Done This Yet
 
-Yeah, we're still working on it.  We're using the [extending](https://github.com/mozilla/towtruck/issues?labels=extending&milestone=&page=1&state=open) label to categorize tickets related to this.
+Yeah, we're still working on it.  We're using the [extending](https://github.com/mozilla/towtruck/issues?labels=extending&milestone=&page=1&state=open) label to categorize tickets related to this.  What follows is what we *have* done, and will continue to be expanded as we handle issues.  If you have a use case you'd like us to address, please [open a new issue](https://github.com/mozilla/towtruck/issues/new) and describe it.
 
 ## `TowTruck.reinitialize()`
 
