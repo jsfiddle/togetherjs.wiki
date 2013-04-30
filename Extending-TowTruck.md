@@ -38,6 +38,18 @@ Or if you want to set things separately you can do:
 TowTruckConfig_on_ready = function () {};
 ```
 
+## Deferring Initialization
+
+TowTruck starts up automatically as soon as it can, especially when continuing a session.  Sometimes this is problematic, like an application that bootstraps all of its UI after page load.  To defer this initialization, define a function `TowTruckConfig_callToStart` like:
+
+```js
+TowTruckConfig_callToStart = function (callback) {
+  MyApp.onload = callback;
+};
+```
+
+In this example when `MyApp.onload()` is called, TowTruck will start to initialize itself.  Note that calling `TowTruck.reinitialize()` might be sufficient for your application's needs if it does a lot of setup after the page loads.
+
 ## Getting At The Innards
 
 You can still get at TowTruck, even if you can't rely on the internals not to change underneath you.  (You would be well recommended to deploy your own copy of the client if you do this stuff.)
