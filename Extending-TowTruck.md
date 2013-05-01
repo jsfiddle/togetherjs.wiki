@@ -1,8 +1,140 @@
 This page documents some of the ways you can customize the TowTruck experience on your site.  Especially how you can extend TowTruck to synchronize parts of your application that require special treatment.
 
-### We Haven't Done This Yet
+### Work in progress
 
-Yeah, we're still working on it.  We're using the [extending](https://github.com/mozilla/towtruck/issues?labels=extending&milestone=&page=1&state=open) label to categorize tickets related to this.  What follows is what we *have* done, and will continue to be expanded as we handle issues.  If you have a use case you'd like us to address, please [open a new issue](https://github.com/mozilla/towtruck/issues/new) and describe it.
+We're still working on this part, and your feedback is especially iportant.  We're using the [extending](https://github.com/mozilla/towtruck/issues?labels=extending&milestone=&page=1&state=open) label to categorize tickets related to this.  If you have a use case you'd like us to address, please [open a new issue](https://github.com/mozilla/towtruck/issues/new) and describe it – and don't be shy, if it's a problem that can be solved with the API we've already implemented we don't mind describing how to use it in detail in a ticket.
+
+### Configuring events
+
+Like other configuration, you may not wish to set up these callbacks before `towtruck.js` is loaded.  You can do that with the `"on"` configuration parameter, like:
+
+```js
+TowTruckConfig_on = {
+  ready: function () {}
+};
+```
+
+Or if you want to set things separately you can do:
+
+```js
+TowTruckConfig_on_ready = function () {};
+```
+
+## Communication Channel
+
+If you have a component you want to synchronize between two clients, you'll want to use the TowTruck communication channel.  This is a broadcast channel – any message you send is sent to everyone else in the session (which can also be no one), and includes people who are on different pages.
+
+All messages are JSON objects with a `type` property.  Custom application messages are put into their own namespace.  So imagine you want to keep an element hidden or visible on all clients, in a synchronized way, and when the element visibility changes an event is fired, `MyApp.emit("visibilityChange", element, isVisible)`:
+
+```js
+TowTruckConfig_on_ready = function () {
+  MyApp.on("visibilityChange", fireTowTruckVisibility);
+};
+TowTruckConfig_on_close = function () {
+  MyApp.off("visibilityChange", fireTowTruckVisibility);
+};
+```
+
+Now when TowTruck is activated we'll call `fireTowTruckVisibility(el, isVisible)`.  Now we have to write that function:
+
+```js
+function fireTowTruckVisibility(element, isVisible) {
+  TowTruck.send({type: "visibilityChange", isVisible: isVisible, element: element});
+}
+```
+
+Well, that's not quite right, we have to send a JSON object, and we can't send `element`.  Instead we need to give an identifier for the element.  TowTruck has a helpful function for that, which will require us to import the `elementFinder` module:
+
+```js
+function fireTowTruckVisibility(element, isVisible) {
+  var elementFinder = TowTruck.require("elementFinder");
+  var location = elementFinder.elementLocation(element);
+  TowTruck.send({type: "visibilityChange", isVisible: isVisible, element: location});
+}
+```
+
+Then we also have to listen for the message.  We can setup this listener right away (without using the ready/close TowTruck events) because when TowTruck isn't on then the event will just not fire:
+
+```js
+TowTruck.hub.on("visibilityChange", function (msg) {
+  var elementFinder = TowTruck.require("elementFinder");
+  // If the element can't be found this will throw an exception:
+  var element = elementFinder.findElement(msg.element);
+  MyApp.changeVisibility(element, msg.isVisible);
+});
+```
+
+This has two major problems though: when you call `MyApp.changeVisibility` it will probably fire a `visibilityChange` event, which will cause another `fireTowTruckVisibility` call.  The result may or may not be circular, but it's definitely not efficient.  Another problem is that you can get messages from peers who are at a different URL.  We'll use a simple global variable to handle the first case, and `msg.sameUrl` to fix the second:
+
+```js
+var visibilityChangeFromRemote = false;
+
+function fireTowTruckVisibility(element, isVisible) {
+  if (visibilityChangeFromRemote) {
+    return;
+  }
+  var elementFinder = TowTruck.require("elementFinder");
+  var location = elementFinder.elementLocation(element);
+  TowTruck.send({type: "visibilityChange", isVisible: isVisible, element: location});
+}
+
+TowTruck.hub.on("visibilityChange", function (msg) {
+  if (! msg.sameUrl) {
+    return;
+  }
+  var elementFinder = TowTruck.require("elementFinder");
+  // If the element can't be found this will throw an exception:
+  var element = elementFinder.findElement(msg.element);
+  visibilityChangeFromRemote = true;
+  try {
+    MyApp.changeVisibility(element, msg.isVisible);
+  } finally {
+    visibilityChangeFromRemote = false;
+  }
+});
+```
+
+Now we're getting close, except for one last problem: these events sync everything when the users are on the same page, but there may be a late comer whose page won't be in sync with everything else.  An event `towtruck.hello` will fire when a person appears on a new page, and we can use to that send all our state.  To do this we'll imagine the `MyApp` object has a function like `MyApp.allToggleElements()` that returns a list of elements that we'd be expected to sync.
+
+```js
+TowTruck.hub.on("towtruck.hello", function (msg) {
+  if (! msg.sameUrl) {
+    return;
+  }
+  MyApp.allToggleElements.forEach(function (el) {
+    var isVisible = $(el).is(":visible");
+    fireTowTruckVisibility(el, isVisible);
+  });
+});
+```
+
+### Implementing those visibility function from jQuery
+
+Let's say your app doesn't have all these methods, and you are just using plain ol' jQuery.  Here's how you might implement them each; you'll just have to start using `$(el).syncShow()` and `$(el).syncHide()` to do your showing and hiding:
+
+```js
+$.fn.syncShow = function () {
+  this.show();
+  this.trigger("visibilityChange");
+};
+
+$.fn.syncHide = function () {
+  this.hide();
+  this.trigger("visibilityChange");
+};
+
+$(document).on("visibilityChange", function () {
+  MyApp.emit("visibilityChange", this, $(this).is(":visible"));
+});
+
+MyApp.changeVisibility = function (el, isVisible) {
+  if (isVisible && ! el.is(":visible")) {
+    el.syncShow();
+  } else if ((! isVisible) && el.is(":visible")) {
+    el.syncHide();
+  }
+};
+```
 
 ## `TowTruck.reinitialize()`
 
@@ -21,22 +153,6 @@ The `TowTruck` object is an event emitter.  It uses the style of `TowTruck.on("e
 
 - `TowTruck.on("ready", function () {})`: emitted when TowTruck is fully started up.
 - `TowTruck.on("close", function () {})`: emitted when TowTruck is closed.  This is *not* emitted when the page simply closes or navigates elsewhere.  It is only closed when TowTruck is specifically stopped.
-
-### Configuring events
-
-Like other configuration, you may not wish to set up these callbacks before `towtruck.js` is loaded.  You can do that with the `"on"` configuration parameter, like:
-
-```js
-TowTruckConfig_on = {
-  ready: function () {}
-};
-```
-
-Or if you want to set things separately you can do:
-
-```js
-TowTruckConfig_on_ready = function () {};
-```
 
 ## Deferring Initialization
 
