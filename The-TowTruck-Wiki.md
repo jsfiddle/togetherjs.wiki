@@ -1,1 +1,0 @@
-This wiki is currently being used just for [contributor documentation](Contributing) – other documentation is going on [the main TowTruck site](https://towtruck.mozillalabs.com)
