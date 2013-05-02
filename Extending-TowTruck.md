@@ -108,6 +108,8 @@ TowTruck.hub.on("towtruck.hello", function (msg) {
 });
 ```
 
+You'll notice that multiple clients might do this reset.  This is an open question for us, and in the future we'll provide a higher-level API for this kind of initialization.
+
 ### Implementing those visibility function from jQuery
 
 Let's say your app doesn't have all these methods, and you are just using plain ol' jQuery.  Here's how you might implement them each; you'll just have to start using `$(el).syncShow()` and `$(el).syncHide()` to do your showing and hiding:
@@ -135,6 +137,30 @@ MyApp.changeVisibility = function (el, isVisible) {
   }
 };
 ```
+
+## Setting identity information
+
+There's a good chance your application has its own identity, and you know the name of the user, and perhaps have an avatar.  (If you don't have an avatar but do have an email, you might want to use that to make a Gravatar.)
+
+To see an example of this see `/example/app-integration`
+
+To do this you configure TowTruck with some functions:
+
+`TowTruckConfig_getUserName = function () {return 'User Name';};`
+
+This returns the user's name (or nick).  Return null if you can't determine the name.
+
+`TowTruckConfig_getUserAvatar = function () {return avatarUrl;};`
+
+This returns a URL to the user's avatar.  It should be 40px square.  Again return null if you aren't sure.
+
+`TowTruckConfig_getUserColor = function () {return '#ff00ff';};`
+
+This returns the user's preferred color that represents them.  This should be a CSS color.
+
+If any of these values are updated while in the page (like if you have a login process that doesn't cause a page reload) then call `TowTruck.refreshUserData()` and the respective `getUser*` callbacks will all be called again.
+
+See [#504](https://github.com/mozilla/towtruck/issues/504) for a bug related to improving this support.
 
 ## `TowTruck.reinitialize()`
 
