@@ -1,4 +1,5 @@
-asdf
+Specs:
+- all gfx need to be @2x for retina displays
 
 #Session Menu
 
