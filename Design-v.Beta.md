@@ -192,6 +192,8 @@
 * The animation for how the notification slides in and then fades away: https://www.dropbox.com/s/fduyvphu6ex4w6f/notification-animation.mov
 * Animation for multiple stacked notifications: https://www.dropbox.com/s/fduyvphu6ex4w6f/notification-animation.mov
 * If there's a chat notification, and the chat window is open, the notification appears inline in the chat window.
+* Inline notifications: ![inline notification](https://f.cloud.github.com/assets/2692810/431905/de7534da-ae96-11e2-87c1-9a4449737400.png)
+* Inline notification with actions: ![inline notification with action](https://f.cloud.github.com/assets/2692810/431904/de724cf2-ae96-11e2-85ff-746e2134b0fa.png)
 
 ## Interactions
 * If a user clicks a chat notification, it'll open up the chat message
