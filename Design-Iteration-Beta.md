@@ -2,7 +2,6 @@ Specs:
 - all gfx need to be @2x for retina displays
 
 #Walkthrough/Help
-
 ## Screens
 ### Intro
 ### Account
@@ -11,8 +10,15 @@ Specs:
 ### Chat
 ### WebRTC Audio
 ### Start
-
 ## Interaction
+
+#Dock
+## Buttons
+## Behaviors
+## Animations
+## Windows
+### Modals
+
 
 
 #Session Menu
