@@ -72,6 +72,7 @@
 * Walkthrough needs pagination to tell user how many steps in Walkthrough there are.
 * Walkthrough has a skip button that ends the Walkthrough that says "Use TowTruck!"
 * Arrow animates to point to the part of the dock.
+* Mouse should have icon to show it's not actionable on the dock #306
 
 #Dock
 ## Mockup
@@ -155,9 +156,12 @@
 ## Mockup
 ## Names
 ## Cursors
+* when user is down the page, cursor will not bounce, but will have a shimmer effect.
+* when user is down the page, the cursor will rotate 90deg counter-clockwise to point down.
 ## Behaviors
 * When the user is typing the animation will look like this: https://www.dropbox.com/s/3mri6oiquyqluxk/mouse-cursor-typing-pointing.mov
 * When the user is down the page, the arrow animation will look like this: https://www.dropbox.com/s/3mri6oiquyqluxk/mouse-cursor-typing-pointing.mov
+* when user is down the page, there will be no cursor pop-in, like here: https://www.dropbox.com/s/8jmuthk6rsbe7gi/cursor-highlight.mov
 
 ## Interactions
 
