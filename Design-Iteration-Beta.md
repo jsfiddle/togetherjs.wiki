@@ -5,43 +5,43 @@
 
 #Walkthrough/Help
 ## Mockup
-![Session Menu](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
+![Walkthrough](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
 
 ### Intro
-![Session Menu](https://f.cloud.github.com/assets/2692810/459791/99738322-b40a-11e2-92af-3f205208f0e2.png)
+![Intro](https://f.cloud.github.com/assets/2692810/459791/99738322-b40a-11e2-92af-3f205208f0e2.png)
 * Text will say ""
 
 ### Account
-![Session Menu](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
+![Session Menu](https://f.cloud.github.com/assets/2692810/459810/09d18524-b40b-11e2-9ce1-2eccb76079d7.png)
 * Header text: "Edit your Account"
 * Body text: "You can edit your name, avatar and user color here.  You can also end the TowTruck session."
 * User enters their name here in a field in the modal Walkthrough.
 * In the middle of the modal is a screenshot of the Menu.
 
 ### Invite
-![Session Menu](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
+![Invite](https://f.cloud.github.com/assets/2692810/459811/0b3c7b62-b40b-11e2-8e67-7cf4ecf9d04e.png)
 * Creator will see text that will say "Invite friends to the session."
 * Participant will see text that will say "Add friends to the session."
 * User invites a friend to the session in field in the modal Walkthrough.
 * In the middle of the modal is a screenshot of the Invite window.
 
 ### Participants
-![Session Menu](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
+![Participants](https://f.cloud.github.com/assets/2692810/459812/0d88a88c-b40b-11e2-881b-648255933353.png)
 * Text will say ""
 * In the middle of the modal is a screenshot of the Participant window.
 
 ### Chat
-![Session Menu](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
+![Chat](https://f.cloud.github.com/assets/2692810/459814/11ef6226-b40b-11e2-8fb0-f359acd4c487.png)
 * Text will say ""
 * In the middle of the modal is a screenshot of the Chat window.
 
 ### WebRTC Audio
-![Session Menu](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
+![webrtc](https://f.cloud.github.com/assets/2692810/459817/1aa7da56-b40b-11e2-9f10-6c7f3a2e6691.png)
 * Text will say ""
 * In the middle of the modal is a screenshot of the WebRTC window.
 
 ### Start
-![Session Menu](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
+![star](https://f.cloud.github.com/assets/2692810/459818/1d48abb4-b40b-11e2-8039-a74ed9dc4bbe.png)
 * Text will say ""
 
 ## Interaction
