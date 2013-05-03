@@ -97,6 +97,8 @@
 
 ## Animations
 ## Windows
+* Here is a baseline window, with the Title up top, a close button on the right.  Text in the middle, and action buttons at the bottom. ![window](https://f.cloud.github.com/assets/2692810/460124/4a52936c-b416-11e2-9588-238c560e6ff1.png)
+
 * Here is how window will animate when it's pressed to open: https://www.dropbox.com/s/orzlwc9u0c0zvyl/popout-animation.mov
 
 ### Modals
