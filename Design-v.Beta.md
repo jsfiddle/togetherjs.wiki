@@ -115,7 +115,13 @@
 * They can click "Change your name" and the name input field highlights so they can change it and press Enter or click outside of the input field to save it.
 
 ## Update avatar
+![update color](https://f.cloud.github.com/assets/2692810/461047/93b4018a-b42f-11e2-9408-81201e01eaea.png)
+* User clicks "Update avatar" from dropdown menu, and a modal appears that says "Update avatar"
+
 ## Update color
+![update color](https://f.cloud.github.com/assets/2692810/461047/93b4018a-b42f-11e2-9408-81201e01eaea.png)
+* User clicks "Update color" from dropdown menu, and a modal appears that says "Update color"
+
 ## Feedback
 ## Help
 ## End Session
