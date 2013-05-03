@@ -5,6 +5,7 @@
 
 #Walkthrough/Help
 ## Mockup
+![Session Menu](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
 
 ### Intro
 * Text will say ""
