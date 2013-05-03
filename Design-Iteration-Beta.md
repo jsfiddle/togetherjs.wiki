@@ -1,16 +1,38 @@
 #Specs
 * all gfx need to be @2x for retina displays
+* Person who starts the session is the "Creator"
+* Person who enters the session is the "Participant"
 
 #Walkthrough/Help
 ## Mockup
+
 ### Intro
+* Text will say ""
 ### Account
+* Header text: "Edit your Account"
+* Body text: "You can edit your name, avatar and user color here.  You can also end the TowTruck session."
+* User enters their name here in a field in the modal Walkthrough.
 ### Invite
+* Creator will see text that will say "Invite friends to the session."
+* Participant will see text that will say "Add friends to the session."
+* User invites a friend to the session in link in the modal Walkthrough
 ### Participants
+* Text will say ""
 ### Chat
+* Text will say ""
 ### WebRTC Audio
+* Text will say ""
 ### Start
+* Text will say ""
 ## Interaction
+* 
+## Behaviors
+* Disable user from clicking on dock and interacting, otherwise it will throw up windows during the Walkthrough.
+* Any notifications, chats, etc should be behind the overlay, otherwise it will pop over the Walkthrough and confuse the user.
+* Walkthrough needs pagination to tell user how many steps in Walkthrough there are.
+* Walkthrough modal should stay in one place and not jump around.
+* Walkthrough needs pagination to tell user how many steps in Walkthrough there are.
+* Walkthrough has a skip button that ends the Walkthrough that says "I'm ready!"
 
 #Dock
 ## Mockup
@@ -57,6 +79,8 @@
 ## Mockup
 ## Windows
 ## Behaviors
+### Creator POV
+### Participant POV
 ## Interactions
 
 #Participant-finger
@@ -69,5 +93,34 @@
 #Notifications
 ## Mockup
 ## Types
+* you receive a chat msg
+* participant joins your session
+* participant leaves your session
+* participant goes to a new page
+* participant wants you to follow them to the new page
+* you go to a new page (do we need this one? I think we should remove it. This one notifies you where the other user is, which doesnt scale to multiple users. I think moving forward, you will click a user's avatar to see where they are)
+* Incoming audio chat
+* Outgoing audio chat pending
+* Audio chat failed
+* Cannot connect to server
+* Participant idle
+* Ad hoc internal message (some developer or debug related things produce these)
+* Maybe user has changed name or avatar?
+* Leaving the session might happen because of timeout or explicit close; distinguishing these might be good
+## Behaviors
+## Interactions
+
+#Participant joins ession
+## Mockup
+## Behaviors
+## Interactions
+
+#Participant leaves session
+## Mockup
+## Behaviors
+## Interactions
+
+#Creator ends session
+## Mockup
 ## Behaviors
 ## Interactions
