@@ -23,9 +23,9 @@
 * Has the Vimeo Video
 * needs backup image if Vimeo video is not playing.
 
-### Account
+### Profile
 ![Session Menu](https://f.cloud.github.com/assets/2692810/459810/09d18524-b40b-11e2-9ce1-2eccb76079d7.png)
-* Header text: "Edit your Account"
+* Header text: "Edit your Profile"
 * Body text: "You can edit your name, avatar and user color here.  You can also end the TowTruck session."
 * User enters their name here in a field in the modal Walkthrough.
 * In the middle of the modal is a screenshot of the Menu.
@@ -80,7 +80,7 @@
 ![dock with participants](https://f.cloud.github.com/assets/2692810/460097/69d651a2-b415-11e2-91d8-94e68d27cf55.png)
 
 ## Buttons
-### Account
+### Profile
 * avatars should have their participant color as a 2px border
 
 ### Invite
@@ -105,7 +105,7 @@
 ### Modals
 * Here is a baseline for a modal.  It has an overlay in the background with #000000 at opacity 0.7%: ![modal](https://f.cloud.github.com/assets/2692810/460138/ad64bb6a-b416-11e2-970d-ee56ef31211e.png)
 
-#Account
+#Profile
 ## Mockup
 ### Menu
 ![Session Menu](https://f.cloud.github.com/assets/25260/457012/738f0556-b382-11e2-896a-00c841a7527b.png)
