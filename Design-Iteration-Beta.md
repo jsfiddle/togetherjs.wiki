@@ -112,6 +112,7 @@
 ### Click on avatar
 * Clicking on the participant's avatar in the dock will open the participant's window, and scrollTo the user on the page.
 * Here is how it works: https://www.dropbox.com/s/8jmuthk6rsbe7gi/cursor-highlight.mov
+
 ### Creator POV
 ### Participant POV
 ## Interactions
@@ -123,6 +124,9 @@
 ## Names
 ## Cursors
 ## Behaviors
+* When the user is typing the animation will look like this: https://www.dropbox.com/s/3mri6oiquyqluxk/mouse-cursor-typing-pointing.mov
+* When the user is down the page, the arrow animation will look like this: https://www.dropbox.com/s/3mri6oiquyqluxk/mouse-cursor-typing-pointing.mov
+
 ## Interactions
 
 #Notifications
@@ -148,11 +152,19 @@
 #Participant joins ession
 ## Mockup
 ## Behaviors
+* When a participant joins the session, it'll look like this: https://www.dropbox.com/s/iay58833c0tw001/avatar-enter-exit.mov
+* In addition, the dock will slide down extra space, and avatar will pop in like this: https://www.dropbox.com/s/6na5zleq4nw48rz/towtruck-baseline.mov
+* The cursor will pop in like this: https://www.dropbox.com/s/8jmuthk6rsbe7gi/cursor-highlight.mov
+
 ## Interactions
 
 #Participant leaves session
 ## Mockup
 ## Behaviors
+* When a participant leaves the session, it'll look like this: https://www.dropbox.com/s/iay58833c0tw001/avatar-enter-exit.mov
+* In addition, the dock will slide up, and avatar will pop out like this: https://www.dropbox.com/s/6na5zleq4nw48rz/towtruck-baseline.mov
+* The cursor will pop out like this: https://www.dropbox.com/s/8jmuthk6rsbe7gi/cursor-highlight.mov
+
 ## Interactions
 
 #Creator ends session
