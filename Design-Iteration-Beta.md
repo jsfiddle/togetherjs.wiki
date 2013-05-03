@@ -2,7 +2,7 @@
 * all gfx need to be @2x for retina displays
 
 #Walkthrough/Help
-## Screens
+## Mockup
 ### Intro
 ### Account
 ### Invite
@@ -13,7 +13,7 @@
 ## Interaction
 
 #Dock
-## Screens
+## Mockup
 ## Buttons
 ### Account
 ### Invite
@@ -27,7 +27,7 @@
 ### Modals
 
 #Account
-## Screens
+## Mockup
 ### Menu
 ![Session Menu](https://f.cloud.github.com/assets/25260/457012/738f0556-b382-11e2-896a-00c841a7527b.png)
 ## Update name
@@ -38,7 +38,36 @@
 ## End Session
 
 #Invite
-## Screens
+## Mockup
 ## Window
 ### Creator
 ### Participant
+
+#WebRTC Audio
+## Mockup
+## Windows
+## Behaviors
+
+#Chat
+## Mockup
+## Windows
+## Behaviors
+
+#Participants
+## Mockup
+## Windows
+## Behaviors
+## Interactions
+
+#Participant-finger
+## Mockup
+## Names
+## Cursors
+## Behaviors
+## Interactions
+
+#Notifications
+## Mockup
+## Types
+## Behaviors
+## Interactions
