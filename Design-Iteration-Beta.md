@@ -13,20 +13,27 @@
 * Header text: "Edit your Account"
 * Body text: "You can edit your name, avatar and user color here.  You can also end the TowTruck session."
 * User enters their name here in a field in the modal Walkthrough.
+
 ### Invite
 * Creator will see text that will say "Invite friends to the session."
 * Participant will see text that will say "Add friends to the session."
 * User invites a friend to the session in link in the modal Walkthrough
+
 ### Participants
 * Text will say ""
+
 ### Chat
 * Text will say ""
+
 ### WebRTC Audio
 * Text will say ""
+
 ### Start
 * Text will say ""
+
 ## Interaction
 * 
+
 ## Behaviors
 * Disable user from clicking on dock and interacting, otherwise it will throw up windows during the Walkthrough.
 * Any notifications, chats, etc should be behind the overlay, otherwise it will pop over the Walkthrough and confuse the user.
