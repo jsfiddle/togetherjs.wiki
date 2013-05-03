@@ -76,13 +76,20 @@
 ## Behaviors
 ## Animations
 ## Windows
+* Here is how window will animate when it's pressed to open: https://www.dropbox.com/s/orzlwc9u0c0zvyl/popout-animation.mov
+
 ### Modals
 
 #Account
 ## Mockup
 ### Menu
 ![Session Menu](https://f.cloud.github.com/assets/25260/457012/738f0556-b382-11e2-896a-00c841a7527b.png)
+* Here is how the Menu will pop open, as a dropdown: https://www.dropbox.com/s/6na5zleq4nw48rz/towtruck-baseline.mov
+
 ## Update name
+* Here is how a user can update their name: https://www.dropbox.com/s/6na5zleq4nw48rz/towtruck-baseline.mov
+* They can click "Change your name" and the name input field highlights so they can change it and press Enter or click outside of the input field to save it.
+
 ## Update avatar
 ## Update color
 ## Feedback
@@ -112,6 +119,7 @@
 ### Click on avatar
 * Clicking on the participant's avatar in the dock will open the participant's window, and scrollTo the user on the page.
 * Here is how it works: https://www.dropbox.com/s/8jmuthk6rsbe7gi/cursor-highlight.mov
+* Also, the Participant window will pop out
 
 ### Creator POV
 ### Participant POV
@@ -146,8 +154,14 @@
 * Ad hoc internal message (some developer or debug related things produce these)
 * Maybe user has changed name or avatar?
 * Leaving the session might happen because of timeout or explicit close; distinguishing these might be good
+
 ## Behaviors
+* The animation for how the notification slides in and then fades away: https://www.dropbox.com/s/fduyvphu6ex4w6f/notification-animation.mov
+* Animation for multiple stacked notifications: https://www.dropbox.com/s/fduyvphu6ex4w6f/notification-animation.mov
+* If there's a chat notification, and the chat window is open, the notification appears inline in the chat window.
+
 ## Interactions
+* If a user clicks a chat notification, it'll open up the chat message
 
 #Participant joins ession
 ## Mockup
