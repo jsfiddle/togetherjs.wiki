@@ -1,7 +1,19 @@
 Specs:
 - all gfx need to be @2x for retina displays
 
-#Session Menu1
+#Walkthrough/Help
+
+## Screens
+### Intro
+### Account
+### Invite
+### Participants
+### Chat
+### WebRTC Audio
+### Start
+
+## Interaction
+
 
 #Session Menu
 
