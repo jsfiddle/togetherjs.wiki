@@ -102,6 +102,7 @@
 * Here is how window will animate when it's pressed to open: https://www.dropbox.com/s/orzlwc9u0c0zvyl/popout-animation.mov
 
 ### Modals
+* Here is a baseline for a modal.  It has an overlay in the background with #000000 at opacity 0.7%: ![modal](https://f.cloud.github.com/assets/2692810/460138/ad64bb6a-b416-11e2-970d-ee56ef31211e.png)
 
 #Account
 ## Mockup
