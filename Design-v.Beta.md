@@ -108,8 +108,7 @@
 #Profile
 ## Mockup
 ### Menu
-![Session Menu](https://f.cloud.github.com/assets/25260/457012/738f0556-b382-11e2-896a-00c841a7527b.png)
-* Here is how the Menu will pop open, as a dropdown: https://www.dropbox.com/s/6na5zleq4nw48rz/towtruck-baseline.mov
+![Profile](https://f.cloud.github.com/assets/2692810/461047/93b4018a-b42f-11e2-9408-81201e01eaea.png)
 
 ## Update name
 * Here is how a user can update their name: https://www.dropbox.com/s/6na5zleq4nw48rz/towtruck-baseline.mov
