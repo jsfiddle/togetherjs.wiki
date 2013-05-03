@@ -2,15 +2,15 @@
 ## Styles
 * all p-tags have a font-size of 14px and a line-height of 20px.
 * Font is Open Sans, with a default for Helvetica or sans-serif.
+* all links do not have an underline by default, and have an underline only on hover.
 
 ## Buttons
-* 
+* every button should have a default, hover and pressed/active state
 
 ## Other
 * all gfx need to be @2x for retina displays.  Also, CSS needs to compensate for retina as well.
 * Person who starts the session is the "Creator"
 * Person who enters the session is the "Participant"
-
 
 #Walkthrough/Help
 ## Mockup
@@ -81,23 +81,34 @@
 
 ## Buttons
 ### Profile
-* avatars should have their participant color as a 2px border
+![profile button](https://f.cloud.github.com/assets/2692810/461162/9f4247d4-b432-11e2-9728-b9fc1d459241.png)
+* your Profile avatar should have your participant color as a 2px border
+* there is a little triangle next to the avatar to signify there is a dropdown menu
+* hitting the button creates a dropdown menu
 
 ### Invite
+![invite](https://f.cloud.github.com/assets/2692810/451605/d3ee32b2-b2b2-11e2-8615-7e5097775e8f.png)
+* share/invite icon will create a popout window
+
 ### WebRTC
+![invite](https://f.cloud.github.com/assets/2692810/461180/fb70d304-b432-11e2-8fa5-2900a292af6b.png)
+
 ### Chat
+![chat](https://f.cloud.github.com/assets/2692810/461200/426aff6e-b433-11e2-87d5-f57fd9102388.png)
+
 ### Participants
+![participants](https://f.cloud.github.com/assets/2692810/427994/6994cc42-adf7-11e2-9289-4326664e2552.png)
 * mouse-hover on avatars displays their name in a bubble
-![window](https://f.cloud.github.com/assets/2692810/427994/6994cc42-adf7-11e2-9289-4326664e2552.png)
+* participant avatar has 2px border with their color
 
 ### Drag
+![drag](https://f.cloud.github.com/assets/2692810/461202/668b6d66-b433-11e2-8ba4-3348f6d2d32c.png)
 * user can drag the dock to different sides of the browser chrome.
 * the sides of the browser chrome where the user can bring it to are highlighted.
 
 ## Behaviors
 * all icons should have a tooltip noting what they are
 
-## Animations
 ## Windows
 * Here is a baseline window, with the Title up top, a close button on the right.  Text in the middle, and action buttons at the bottom. ![window](https://f.cloud.github.com/assets/2692810/460124/4a52936c-b416-11e2-9588-238c560e6ff1.png)
 
@@ -124,8 +135,15 @@
 * User clicks "Update color" from dropdown menu, and a modal appears that says "Update color"
 
 ## Feedback
+![update color](https://f.cloud.github.com/assets/2692810/461285/bbbc866a-b435-11e2-98cc-98dfb81aadec.png)
+* Clicking the Feedback button brings up the Feedback form
+
 ## Help
+* Clicking the Help button starts up the Walkthrough again.
+
 ## End Session
+* Clicking the End Session brings up a modal asking the user if they'd like to end the session.
+
 
 #Invite
 ## Mockup
