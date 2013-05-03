@@ -8,28 +8,40 @@
 ![Session Menu](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
 
 ### Intro
+![Session Menu](https://f.cloud.github.com/assets/2692810/459791/99738322-b40a-11e2-92af-3f205208f0e2.png)
 * Text will say ""
 
 ### Account
+![Session Menu](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
 * Header text: "Edit your Account"
 * Body text: "You can edit your name, avatar and user color here.  You can also end the TowTruck session."
 * User enters their name here in a field in the modal Walkthrough.
+* In the middle of the modal is a screenshot of the Menu.
 
 ### Invite
+![Session Menu](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
 * Creator will see text that will say "Invite friends to the session."
 * Participant will see text that will say "Add friends to the session."
-* User invites a friend to the session in link in the modal Walkthrough
+* User invites a friend to the session in field in the modal Walkthrough.
+* In the middle of the modal is a screenshot of the Invite window.
 
 ### Participants
+![Session Menu](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
 * Text will say ""
+* In the middle of the modal is a screenshot of the Participant window.
 
 ### Chat
+![Session Menu](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
 * Text will say ""
+* In the middle of the modal is a screenshot of the Chat window.
 
 ### WebRTC Audio
+![Session Menu](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
 * Text will say ""
+* In the middle of the modal is a screenshot of the WebRTC window.
 
 ### Start
+![Session Menu](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
 * Text will say ""
 
 ## Interaction
@@ -42,6 +54,7 @@
 * Walkthrough modal should stay in one place and not jump around.
 * Walkthrough needs pagination to tell user how many steps in Walkthrough there are.
 * Walkthrough has a skip button that ends the Walkthrough that says "I'm ready!"
+* Arrow animates to point to the part of the dock.
 
 #Dock
 ## Mockup
