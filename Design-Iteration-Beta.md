@@ -32,7 +32,7 @@
 * Text will say ""
 
 ## Interaction
-* 
+* https://www.dropbox.com/s/k0x6g98uy42cmu8/walkthrough.mov
 
 ## Behaviors
 * Disable user from clicking on dock and interacting, otherwise it will throw up windows during the Walkthrough.
