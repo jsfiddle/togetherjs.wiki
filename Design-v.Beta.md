@@ -127,12 +127,22 @@
 * They can click "Change your name" and the name input field highlights so they can change it and press Enter or click outside of the input field to save it.
 
 ## Update avatar
-![update color](https://f.cloud.github.com/assets/2692810/461047/93b4018a-b42f-11e2-9408-81201e01eaea.png)
+![update avatar](https://f.cloud.github.com/assets/2692810/461373/65d4e726-b438-11e2-9e76-5d72f93e75f2.png)
+![update avatar](https://f.cloud.github.com/assets/2692810/461374/65ebc2de-b438-11e2-9b8f-dc3cf63b4a07.png)
 * User clicks "Update avatar" from dropdown menu, and a modal appears that says "Update avatar"
+* the menu closes
+* the users' avatar is on the left, and he has 2 options, "Upload a photo" a new photo or use the webcam to "Take photo"
+* the user can also Cancel or press Save if he has changed the photo.  Otherwise Save will say Okay.
+* if user presses Upload, a File Directory drops down, and the user selects a file.
+* the avatar on the left changes, and the user can mouse over which turns the cursor to a move cursor.  The user can move the picture around to get it right in the circle frame, and use the sliders to adjust the size of the photo.
+* They can hit Cancel or Save to use the photo.
+* If the user presses "Take photo", they're face appears in the screen on the left in the modal, and an icon appears to take the photo (a camera icon)
 
 ## Update color
-![update color](https://f.cloud.github.com/assets/2692810/461047/93b4018a-b42f-11e2-9408-81201e01eaea.png)
+![update color](https://f.cloud.github.com/assets/2692810/461399/1ad9991e-b439-11e2-9913-6bd94490de68.png)
 * User clicks "Update color" from dropdown menu, and a modal appears that says "Update color"
+* the menu goes away on click
+* user can select a color and hit Cancel or Save
 
 ## Feedback
 ![update color](https://f.cloud.github.com/assets/2692810/461285/bbbc866a-b435-11e2-98cc-98dfb81aadec.png)
@@ -142,27 +152,31 @@
 * Clicking the Help button starts up the Walkthrough again.
 
 ## End Session
+![end session](https://f.cloud.github.com/assets/2692810/461415/d865dc4a-b439-11e2-864d-0883959af4ec.png)
 * Clicking the End Session brings up a modal asking the user if they'd like to end the session.
-
 
 #Invite
 ## Mockup
+![invite](https://f.cloud.github.com/assets/2692810/461399/1ad9991e-b439-11e2-9913-6bd94490de68.png)
 ## Window
 ### Creator
 ### Participant
 
 #WebRTC Audio
 ## Mockup
+![webrtc](https://f.cloud.github.com/assets/2692810/461421/fc441a1e-b439-11e2-8bfc-4a656dd238af.png)
 ## Windows
 ## Behaviors
 
 #Chat
 ## Mockup
+![update color](https://f.cloud.github.com/assets/2692810/461399/1ad9991e-b439-11e2-9913-6bd94490de68.png)
 ## Windows
 ## Behaviors
 
 #Participants
 ## Mockup
+![update color](https://f.cloud.github.com/assets/2692810/461399/1ad9991e-b439-11e2-9913-6bd94490de68.png)
 ## Windows
 ## Behaviors
 ### Click on avatar
@@ -178,6 +192,7 @@
 
 #Participant-finger
 ## Mockup
+![update color](https://f.cloud.github.com/assets/2692810/423000/8e2cdb2a-ad3f-11e2-8818-5e911e928e60.png)
 ## Names
 ## Cursors
 * when user is down the page, cursor will not bounce, but will have a shimmer effect.
@@ -199,6 +214,9 @@
 
 #Notifications
 ## Mockup
+![notification](https://f.cloud.github.com/assets/2692810/432526/914b06d8-aea7-11e2-9902-7c097b7098b7.png)
+![notification with buttons](https://f.cloud.github.com/assets/2692810/461412/a89da434-b439-11e2-8f6b-9f1105ec1cb6.png)
+
 ## Types
 * you receive a chat msg
 * participant joins your session
