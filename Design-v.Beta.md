@@ -1,6 +1,6 @@
 #Specs
 ## Styles
-* all p-tags have a font-size of 14px and a line-height of 20px.
+* all body copy has a font-size of 14px and a line-height of 20px.
 * Font is Open Sans, with a default for Helvetica or sans-serif.
 * all links do not have an underline by default, and have an underline only on hover.
 
@@ -22,6 +22,7 @@
 * Body text: "TowTruck is a service for your website that makes it easy to collaborate in real-time."
 * Has the Vimeo Video
 * needs backup image if Vimeo video is not playing.
+* If walkthrough is on another site, the text will say "You are using TowTruck!" and "TowTruck is a Mozilla Labs service that makes it easy to collaborate in real-time on [site]."
 
 ### Profile
 ![Session Menu](https://f.cloud.github.com/assets/2692810/459810/09d18524-b40b-11e2-9ce1-2eccb76079d7.png)
@@ -72,7 +73,7 @@
 * Walkthrough needs pagination to tell user how many steps in Walkthrough there are.
 * Walkthrough has a skip button that ends the Walkthrough that says "Use TowTruck!"
 * Arrow animates to point to the part of the dock.
-* Mouse should have icon to show it's not actionable on the dock #306
+* Mouse should have icon to show it's not actionable on the dock [#306](https://github.com/mozilla/towtruck/issues/306)
 
 #Dock
 ## Mockup
