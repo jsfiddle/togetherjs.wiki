@@ -9,7 +9,10 @@
 
 ### Intro
 ![Intro](https://f.cloud.github.com/assets/2692810/459791/99738322-b40a-11e2-92af-3f205208f0e2.png)
-* Text will say ""
+* Header text: "Welcome to TowTruck"
+* Body text: "TowTruck is a service for your website that makes it easy to collaborate in real-time."
+* Has the Vimeo Video
+* needs backup image if Vimeo video is not playing.
 
 ### Account
 ![Session Menu](https://f.cloud.github.com/assets/2692810/459810/09d18524-b40b-11e2-9ce1-2eccb76079d7.png)
@@ -20,29 +23,34 @@
 
 ### Invite
 ![Invite](https://f.cloud.github.com/assets/2692810/459811/0b3c7b62-b40b-11e2-8e67-7cf4ecf9d04e.png)
-* Creator will see text that will say "Invite friends to the session."
-* Participant will see text that will say "Add friends to the session."
-* User invites a friend to the session in field in the modal Walkthrough.
+* Header text: "Connect with friends"
+* Creator will see text that will say "Invite friends to the session by clicking the share icon."
+* Participant will see text that will say "Add friends to the session by clicking the share icon."
+* User invites a friend to the session in field in the modal Walkthrough.  Text next it to it should say "Paste this link in IM or email and send to a friend!"
 * In the middle of the modal is a screenshot of the Invite window.
 
 ### Participants
 ![Participants](https://f.cloud.github.com/assets/2692810/459812/0d88a88c-b40b-11e2-881b-648255933353.png)
-* Text will say ""
+* Header text: "See who's in the session"
+* Body will say: "Friends who join the session will appear here.  You can click their avatars to see more."
 * In the middle of the modal is a screenshot of the Participant window.
 
 ### Chat
 ![Chat](https://f.cloud.github.com/assets/2692810/459814/11ef6226-b40b-11e2-8fb0-f359acd4c487.png)
-* Text will say ""
+* Header text: "Chat with friends"
+* Text will say "When friends join your session, you can chat with them here!"
 * In the middle of the modal is a screenshot of the Chat window.
 
 ### WebRTC Audio
 ![webrtc](https://f.cloud.github.com/assets/2692810/459817/1aa7da56-b40b-11e2-9f10-6c7f3a2e6691.png)
-* Text will say ""
+* Header text: "Talk in real-time"
+* Text will say "If your browser supports it, click here to begin a live audio chat. Since this is an experimental feature, you can learn more here."
 * In the middle of the modal is a screenshot of the WebRTC window.
 
 ### Start
 ![star](https://f.cloud.github.com/assets/2692810/459818/1d48abb4-b40b-11e2-8039-a74ed9dc4bbe.png)
-* Text will say ""
+* Header text: "Start TowTruck"
+* Text will say "Alright, you're ready to use TowTruck! Now get collaborating!"
 
 ## Interaction
 * https://www.dropbox.com/s/k0x6g98uy42cmu8/walkthrough.mov
@@ -53,7 +61,7 @@
 * Walkthrough needs pagination to tell user how many steps in Walkthrough there are.
 * Walkthrough modal should stay in one place and not jump around.
 * Walkthrough needs pagination to tell user how many steps in Walkthrough there are.
-* Walkthrough has a skip button that ends the Walkthrough that says "I'm ready!"
+* Walkthrough has a skip button that ends the Walkthrough that says "Use TowTruck!"
 * Arrow animates to point to the part of the dock.
 
 #Dock
