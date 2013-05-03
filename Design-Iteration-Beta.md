@@ -1,7 +1,9 @@
 #Specs
-* all gfx need to be @2x for retina displays
+* all gfx need to be @2x for retina displays.  Also, CSS needs to compensate for retina as well.
 * Person who starts the session is the "Creator"
 * Person who enters the session is the "Participant"
+* all <p> tags have a font-size of 14px and a line-height of 20px.
+* Font is Open Sans, with a default for Helvetica or sans-serif.
 
 #Walkthrough/Help
 ## Mockup
