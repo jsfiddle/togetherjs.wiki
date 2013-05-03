@@ -109,9 +109,14 @@
 ## Mockup
 ## Windows
 ## Behaviors
+### Click on avatar
+* Clicking on the participant's avatar in the dock will open the participant's window, and scrollTo the user on the page.
+* Here is how it works: https://www.dropbox.com/s/8jmuthk6rsbe7gi/cursor-highlight.mov
 ### Creator POV
 ### Participant POV
 ## Interactions
+
+
 
 #Participant-finger
 ## Mockup
