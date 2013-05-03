@@ -142,7 +142,7 @@
 ## Behaviors
 ### Click on avatar
 * Clicking on the participant's avatar in the dock will open the participant's window, and scrollTo the user on the page.
-* Here is how it works: https://www.dropbox.com/s/8jmuthk6rsbe7gi/cursor-highlight.mov
+* Here is how it works: https://www.dropbox.com/s/8jmuthk6rsbe7gi/cursor-highlight.mov (movie shows the cursor popping in, but it would actually be pinned to the bottom of the page – pop in only happens when the cursor appears because of a new participant on the page)
 * Also, the Participant window will pop out
 
 ### Creator POV
