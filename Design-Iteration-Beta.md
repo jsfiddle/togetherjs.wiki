@@ -8,6 +8,7 @@
 
 ### Intro
 * Text will say ""
+
 ### Account
 * Header text: "Edit your Account"
 * Body text: "You can edit your name, avatar and user color here.  You can also end the TowTruck session."
