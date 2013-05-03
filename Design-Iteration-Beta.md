@@ -75,14 +75,26 @@
 
 #Dock
 ## Mockup
+![dock](https://f.cloud.github.com/assets/2692810/460096/69be2622-b415-11e2-8ea8-90fcc8539edf.png)
+![dock with participants](https://f.cloud.github.com/assets/2692810/460097/69d651a2-b415-11e2-91d8-94e68d27cf55.png)
+
 ## Buttons
 ### Account
+* avatars should have their participant color as a 2px border
+
 ### Invite
 ### WebRTC
 ### Chat
 ### Participants
+* mouse-hover on avatars displays their name
+
 ### Drag
+* user can drag the dock to different sides of the browser chrome.
+* the sides of the browser chrome where the user can bring it to are highlighted.
+
 ## Behaviors
+* all icons should have a tooltip noting what they are
+
 ## Animations
 ## Windows
 * Here is how window will animate when it's pressed to open: https://www.dropbox.com/s/orzlwc9u0c0zvyl/popout-animation.mov
