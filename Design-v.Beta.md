@@ -87,7 +87,8 @@
 ### WebRTC
 ### Chat
 ### Participants
-* mouse-hover on avatars displays their name
+* mouse-hover on avatars displays their name in a bubble
+![window](https://f.cloud.github.com/assets/2692810/427994/6994cc42-adf7-11e2-9289-4326664e2552.png)
 
 ### Drag
 * user can drag the dock to different sides of the browser chrome.
@@ -167,6 +168,14 @@
 * When the user is typing the animation will look like this: https://www.dropbox.com/s/3mri6oiquyqluxk/mouse-cursor-typing-pointing.mov
 * When the user is down the page, the arrow animation will look like this: https://www.dropbox.com/s/3mri6oiquyqluxk/mouse-cursor-typing-pointing.mov
 * when user is down the page, there will be no cursor pop-in, like here: https://www.dropbox.com/s/8jmuthk6rsbe7gi/cursor-highlight.mov
+
+## Behaviors
+![update color](https://f.cloud.github.com/assets/2692810/369228/c4ef8a4e-a2d2-11e2-859d-981461088d20.png)
+* Active - For an active participant on the same page as you - Their avatar in the dock will have an opacity of 1. Their cursor + name opacity will be 1.
+* Idle - For an idle participant on the same page as you - Their avatar in the dock will have an opacity of 0.3, and it will have a small icon/badge on the lower right over their avatar that signifies they're idle. In addition, their cursor will have an opacity of 0.3 as will their name.
+* On another page - Their avatar will have an opacity of 0.3 in the dock, and there will be a badge/icon on top of their avatar that signifies they're on another page. In addition, they will not have a cursor on the page.
+![update color](https://f.cloud.github.com/assets/2692810/431480/58356cd0-ae89-11e2-8f91-7c1e13b2b2e9.png)
+* Away/off-screen - when a user is off the page or out of the browser chrome.
 
 ## Interactions
 
