@@ -162,7 +162,7 @@
 
 #Invite
 ## Mockup
-![invite](https://f.cloud.github.com/assets/2692810/461399/1ad9991e-b439-11e2-9913-6bd94490de68.png)
+![invite](https://f.cloud.github.com/assets/2692810/451605/d3ee32b2-b2b2-11e2-8615-7e5097775e8f.png)
 ## Window
 * The header text will say "Invite a friend"
 * Body copy will say "Share this link over IM or email:"
@@ -289,6 +289,8 @@
 
 #Creator ends session
 ## Mockup
+![leave session](https://f.cloud.github.com/assets/2692810/464344/62d38156-b5da-11e2-887f-e9893295a764.png)
+
 ## Behaviors
 * for the user ending the session - a notification will appear that the TowTruck session has ended, and that fades out. the user can still interact with their page.
 * for the participants in the session, they will see a modal that will have header text that says "TowTruck session has ended" and body text that says "[user] has ended this TowTruck session.  If you would like to stay on the current page, please click [Continue] below.  Otherwise, close the browser window." with a [Continue] button in the modal.
