@@ -165,18 +165,29 @@
 #WebRTC Audio
 ## Mockup
 ![webrtc](https://f.cloud.github.com/assets/2692810/461421/fc441a1e-b439-11e2-8bfc-4a656dd238af.png)
+
 ## Windows
 ## Behaviors
+* User can end audio chat by pressing the microphone button
+
 
 #Chat
 ## Mockup
-![update color](https://f.cloud.github.com/assets/2692810/461399/1ad9991e-b439-11e2-9913-6bd94490de68.png)
+![chat](https://f.cloud.github.com/assets/2692810/451619/5403ee9c-b2b3-11e2-8f61-34165c9b5ba5.png)
+![chat](https://f.cloud.github.com/assets/2692810/464260/a7abf248-b5d2-11e2-8407-5833064338f3.png)
+
 ## Windows
+* Window has the title "Chatroom" in the header.  The header also has a close button.
+* The participant avatars have the participant colors on the border at 2px.
+* The top of the chat window displays the participants in the current session.
+
 ## Behaviors
+
 
 #Participants
 ## Mockup
 ![update color](https://f.cloud.github.com/assets/2692810/461399/1ad9991e-b439-11e2-9913-6bd94490de68.png)
+
 ## Windows
 ## Behaviors
 ### Click on avatar
@@ -187,8 +198,6 @@
 ### Creator POV
 ### Participant POV
 ## Interactions
-
-
 
 #Participant-finger
 ## Mockup
@@ -243,8 +252,10 @@
 ## Interactions
 * If a user clicks a chat notification, it'll open up the chat message
 
-#Participant joins ession
+#Participant joins session
 ## Mockup
+![join session](https://f.cloud.github.com/assets/2692810/464271/642955fa-b5d3-11e2-8e18-f49979eb174e.png)
+
 ## Behaviors
 * When a participant joins the session, it'll look like this: https://www.dropbox.com/s/iay58833c0tw001/avatar-enter-exit.mov
 * In addition, the dock will slide down extra space, and avatar will pop in like this: https://www.dropbox.com/s/6na5zleq4nw48rz/towtruck-baseline.mov
@@ -254,6 +265,8 @@
 
 #Participant leaves session
 ## Mockup
+![leave session](https://f.cloud.github.com/assets/2692810/464271/642955fa-b5d3-11e2-8e18-f49979eb174e.png)
+
 ## Behaviors
 * When a participant leaves the session, it'll look like this: https://www.dropbox.com/s/iay58833c0tw001/avatar-enter-exit.mov
 * In addition, the dock will slide up, and avatar will pop out like this: https://www.dropbox.com/s/6na5zleq4nw48rz/towtruck-baseline.mov
