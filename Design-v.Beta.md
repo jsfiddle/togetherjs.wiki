@@ -233,6 +233,7 @@
 * Away/off-screen - when a user is off the page or out of the browser chrome.
 
 ## Interactions
+* if a user clicks on the participant-finger, and are on the same page, and the participant is not in the immediate viewport, the user scrollTo the participant + opens up the participant window
 
 #Notifications
 ## Mockup
