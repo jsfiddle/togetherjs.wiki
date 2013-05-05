@@ -108,6 +108,10 @@
 
 ## Behaviors
 * all icons should have a tooltip noting what they are
+* the Participant, Chat, and Invites create a window next to the dock.
+* The Profile btn creates a dropdown menu.
+* In the Profile dropdown menu, each menu item creates a modal, except for "Change your name" and "Help"
+* The WebRTC button creates a popout window, out of the browser chrome.
 
 ## Windows
 * Here is a baseline window, with the Title up top, a close button on the right.  Text in the middle, and action buttons at the bottom. ![window](https://f.cloud.github.com/assets/2692810/460124/4a52936c-b416-11e2-9588-238c560e6ff1.png)
@@ -154,13 +158,20 @@
 ## End Session
 ![end session](https://f.cloud.github.com/assets/2692810/461415/d865dc4a-b439-11e2-864d-0883959af4ec.png)
 * Clicking the End Session brings up a modal asking the user if they'd like to end the session.
+* the body copy will have some text that notifies the user that this will kick the other participants out of their TowTruck session too.
 
 #Invite
 ## Mockup
 ![invite](https://f.cloud.github.com/assets/2692810/461399/1ad9991e-b439-11e2-9913-6bd94490de68.png)
 ## Window
-### Creator
-### Participant
+* The header text will say "Invite a friend"
+* Body copy will say "Share this link over IM or email:"
+
+### Creator POV
+* The header text will say "Invite a friend"
+
+### Participant POV
+* The header text will say "Add a friend"
 
 #WebRTC Audio
 ## Mockup
@@ -180,6 +191,7 @@
 * Window has the title "Chatroom" in the header.  The header also has a close button.
 * The participant avatars have the participant colors on the border at 2px.
 * The top of the chat window displays the participants in the current session.
+* "Me" should be your actual username eg. "Bob".
 
 ## Behaviors
 
@@ -210,6 +222,7 @@
 * When the user is typing the animation will look like this: https://www.dropbox.com/s/3mri6oiquyqluxk/mouse-cursor-typing-pointing.mov
 * When the user is down the page, the arrow animation will look like this: https://www.dropbox.com/s/3mri6oiquyqluxk/mouse-cursor-typing-pointing.mov
 * when user is down the page, there will be no cursor pop-in, like here: https://www.dropbox.com/s/8jmuthk6rsbe7gi/cursor-highlight.mov
+* pulse click has participant color
 
 ## Behaviors
 ![update color](https://f.cloud.github.com/assets/2692810/369228/c4ef8a4e-a2d2-11e2-859d-981461088d20.png)
@@ -277,4 +290,7 @@
 #Creator ends session
 ## Mockup
 ## Behaviors
+* for the user ending the session - a notification will appear that the TowTruck session has ended, and that fades out. the user can still interact with their page.
+* for the participants in the session, they will see a modal that will have header text that says "TowTruck session has ended" and body text that says "[user] has ended this TowTruck session.  If you would like to stay on the current page, please click [Continue] below.  Otherwise, close the browser window." with a [Continue] button in the modal.
+
 ## Interactions
