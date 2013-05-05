@@ -87,7 +87,7 @@
 * hitting the button creates a dropdown menu
 
 ### Invite
-![invite](https://f.cloud.github.com/assets/2692810/451605/d3ee32b2-b2b2-11e2-8615-7e5097775e8f.png)
+![invite](https://f.cloud.github.com/assets/2692810/464250/a6895632-b5d0-11e2-8cd5-4f0af7fd4f16.png)
 * share/invite icon will create a popout window
 
 ### WebRTC
