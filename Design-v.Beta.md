@@ -260,6 +260,11 @@
 * these notifications fade away after 3 seconds
 * these notifications also appear inline in the chat window
 
+### User receives "ad-hoc internal message"
+* these notifications fade away after 3 seconds
+* these notifications also appear inline in the chat window
+* will have an error icon associated with it
+
 ### User receives a "Nudge" notification from a participant
 * notification will be actionable
 * copy will say "[user] wants you to come back to their page.  Would you like to follow? [Yes] [Not right now]"
