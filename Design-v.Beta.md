@@ -3,6 +3,7 @@
 * all body copy has a font-size of 14px and a line-height of 20px.
 * Font is Open Sans, with a default for Helvetica or sans-serif.
 * all links do not have an underline by default, and have an underline only on hover.
+* Flat UI - meaning no gradients or dropshadows (besides behind the windows and dock).
 
 ## Buttons
 * every button should have a default, hover and pressed/active state
