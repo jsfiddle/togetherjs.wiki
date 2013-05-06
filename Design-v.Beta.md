@@ -250,20 +250,74 @@
 ![notification with buttons](https://f.cloud.github.com/assets/2692810/461412/a89da434-b439-11e2-8f6b-9f1105ec1cb6.png)
 
 ## Types
-* you receive a chat msg
-* participant joins your session
-* participant leaves your session
-* participant goes to a new page
-* participant wants you to follow them to the new page
-* you go to a new page (do we need this one? I think we should remove it. This one notifies you where the other user is, which doesnt scale to multiple users. I think moving forward, you will click a user's avatar to see where they are)
-* Incoming audio chat
-* Outgoing audio chat pending
-* Audio chat failed
-* Cannot connect to server
-* Participant idle
-* Ad hoc internal message (some developer or debug related things produce these)
-* Maybe user has changed name or avatar?
-* Leaving the session might happen because of timeout or explicit close; distinguishing these might be good
+### Participant joins/exits the session
+* when a participant joins the session, a notification slides in
+* these notifications fade away after 3 seconds
+* these notifications also appear inline in the chat window
+
+### User received a Chat notification
+* these notifications fade away after 3 seconds
+* these notifications also appear inline in the chat window
+
+### User receives a "Nudge" notification from a participant
+* notification will be actionable
+* copy will say "[user] wants you to come back to their page.  Would you like to follow? [Yes] [Not right now]"
+* user can click the "X" to dismiss the notification.
+* this notification type does not fade away
+* these notifications also appear inline in the chat window with the buttons
+
+### User receives a "Follow" notification that participant has gone to another page
+* notification will be actionable
+* copy will say "[user] has gone to page: http://www.asdf.com.  Would you like to follow? [Yes] [Not right now]"
+* user can click the "X" to close out the notification.
+* this notification type does not fade away
+* these notifications also appear inline in the chat window
+
+### User is on the same page as you/or joined/followed you
+* when a user has followed you to your current location, you will receive a notification that "[user] has joined you on this page."
+* these notifications fade away after 3 seconds
+* these notifications also appear inline in the chat window
+
+### Multiple notifications
+* if there are multiple notifications, they stack on top of each other, then move down.
+
+### Notification when a chat window is open
+* when the chat window is open, the notifications will appear inline in the chat window
+
+### Notification when the Invite, Participant and Profile menu are open
+* the notification will slide in at the top of those windows
+
+### Notification when modal is open
+* the notification will slide in normally next to the dock
+
+### Notifications when the Walkthrough/Help is open:
+* the notifications will appear behind the overlay, and are non-actionable.
+
+### Notification for incoming audio chat
+* this notification will have to be user actionable.
+* a notification slides in notifying the user they have to turn on their Microphone
+* these notifications also appear inline in the chat window
+
+### Notification for outgoing audio chat pending
+* these notifications fade away after 3 seconds
+* these notifications also appear inline in the chat window
+
+### "Audio chat failed" notification
+* these notifications fade away after 3 seconds
+* these notifications also appear inline in the chat window
+
+### "Cannot connect to server" notification
+* these notifications fade away after 3 seconds
+* these notifications also appear inline in the chat window
+
+### Notification for user has changed name or avatar
+* if a user has changed their name or avatar, a notification will slide in, that will fade out after 3 seconds.
+* there will be an inline notification in the chat window signifying this as well.
+
+### Notification for a user leaving the session due to a timeout
+* when a user timesout or is disconnnected, this will be noted "[user] has left the session due to a timeout."
+* these notifications fade away after 3 seconds
+* these notifications also appear inline in the chat window
 
 ## Behaviors
 * The animation for how the notification slides in and then fades away: https://www.dropbox.com/s/fduyvphu6ex4w6f/notification-animation.mov
@@ -273,7 +327,8 @@
 * Inline notification with actions: ![inline notification with action](https://f.cloud.github.com/assets/2692810/431904/de724cf2-ae96-11e2-85ff-746e2134b0fa.png)
 
 ## Interactions
-* If a user clicks a chat notification, it'll open up the chat message
+* If a user clicks a chat notification, it'll open up the chat window
+* when a user clicks the "Follow" button in Follow notification, they follow the user to the next page
 
 #Participant joins session
 ## Mockup
