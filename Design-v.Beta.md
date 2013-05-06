@@ -198,7 +198,7 @@
 
 #Participants
 ## Mockup
-![update color](https://f.cloud.github.com/assets/2692810/461399/1ad9991e-b439-11e2-9913-6bd94490de68.png)
+![participant window](https://f.cloud.github.com/assets/2692810/467095/5b2c0eca-b66e-11e2-8ce6-da4e6c644096.png)
 
 ## Windows
 ## Behaviors
@@ -206,9 +206,17 @@
 * Clicking on the participant's avatar in the dock will open the participant's window, and scrollTo the user on the page.
 * Here is how it works: https://www.dropbox.com/s/8jmuthk6rsbe7gi/cursor-highlight.mov (movie shows the cursor popping in, but it would actually be pinned to the bottom of the page – pop in only happens when the cursor appears because of a new participant on the page)
 * Also, the Participant window will pop out
+* Clicking the participant-finger/name will scroll the user to their current location on the page, and open up the Participant window
+
 
 ### Creator POV
+![creator pov of participant window](https://f.cloud.github.com/assets/2692810/467089/3b83a470-b66e-11e2-873a-b8fbd8cdfafe.png)
+* Admin/creator for the session has an option to remove the participant from the session.
+
 ### Participant POV
+![creator pov of participant window](https://f.cloud.github.com/assets/2692810/467095/5b2c0eca-b66e-11e2-8ce6-da4e6c644096.png)
+* Participant does not see an option/button to "remove another participant" in the participant window.
+
 ## Interactions
 
 #Participant-finger
@@ -234,6 +242,7 @@
 
 ## Interactions
 * if a user clicks on the participant-finger, and are on the same page, and the participant is not in the immediate viewport, the user scrollTo the participant + opens up the participant window
+* Handshake concept (when user's have to agree on saving or committing some information on a page.) https://github.com/mozilla/towtruck/issues/372
 
 #Notifications
 ## Mockup
@@ -274,6 +283,7 @@
 * When a participant joins the session, it'll look like this: https://www.dropbox.com/s/iay58833c0tw001/avatar-enter-exit.mov
 * In addition, the dock will slide down extra space, and avatar will pop in like this: https://www.dropbox.com/s/6na5zleq4nw48rz/towtruck-baseline.mov
 * The cursor will pop in like this: https://www.dropbox.com/s/8jmuthk6rsbe7gi/cursor-highlight.mov
+* If the creator/admin user was on a different page when the participant joined, the participant should go to the current page the creator/admin is on instead of getting a notification where they are.
 
 ## Interactions
 
