@@ -28,7 +28,8 @@
 ![Session Menu](https://f.cloud.github.com/assets/2692810/459810/09d18524-b40b-11e2-9ce1-2eccb76079d7.png)
 * Header text: "Edit your Profile"
 * Body text: "You can edit your TowTruck name, avatar and user color here.  You can also end the TowTruck session here."
-* User enters their name here in a field in the modal Walkthrough.
+* User enters their name here in an input field in the modal Walkthrough.
+* Name is required, and the user can not hit Close or Next until they put in their name.  Close/Next is greyed out.
 * In the middle of the modal is a screenshot of the Menu.
 
 ### Invite
