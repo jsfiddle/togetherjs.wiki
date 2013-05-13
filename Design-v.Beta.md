@@ -196,7 +196,6 @@
 #Chat
 ## Mockup
 ![chat](https://f.cloud.github.com/assets/2692810/498781/85b65f5e-bc1f-11e2-9238-100b2e761f08.png)
-![chat](https://f.cloud.github.com/assets/2692810/464260/a7abf248-b5d2-11e2-8407-5833064338f3.png)
 
 ## Windows
 * Window has the title "Chatroom" in the header.  The header also has a close button.
