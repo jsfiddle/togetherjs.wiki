@@ -153,7 +153,7 @@
 * If the user presses "Take photo", they're face appears in the screen on the left in the modal, and an icon appears to take the photo (a camera icon)
 
 ## Update color
-![update color](https://f.cloud.github.com/assets/2692810/369059/4c1f81ee-a2cf-11e2-841d-a9fbdeea5435.png)
+![update color](https://f.cloud.github.com/assets/2692810/498736/5f32ce90-bc1e-11e2-93e3-b104dfc2c03e.png)
 * User clicks "Update color" from dropdown menu, and a dropdown pointer appears that has color blocks
 * the menu goes away on click
 * once user hits color, the color is updated in the Menu as is the color next to 'Update Color'
@@ -257,7 +257,7 @@
 
 #Notifications
 ## Mockup
-![notification](https://f.cloud.github.com/assets/2692810/432526/914b06d8-aea7-11e2-9902-7c097b7098b7.png)
+![notification](https://f.cloud.github.com/assets/2692810/498740/a90c6210-bc1e-11e2-8cad-acb4a698210e.png)
 ![notification with buttons](https://f.cloud.github.com/assets/2692810/461412/a89da434-b439-11e2-8f6b-9f1105ec1cb6.png)
 
 ## Types
