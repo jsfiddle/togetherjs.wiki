@@ -82,20 +82,20 @@
 
 ## Buttons
 ### Profile
-![profile button](https://f.cloud.github.com/assets/2692810/461162/9f4247d4-b432-11e2-9728-b9fc1d459241.png)
+![profile button](https://f.cloud.github.com/assets/2692810/498899/e0131bd2-bc23-11e2-9e7b-a8e3f46c79e2.png)
 * your Profile avatar should have your participant color as a 2px border
 * there is a little triangle next to the avatar to signify there is a dropdown menu
 * hitting the button creates a dropdown menu
 
 ### Invite
-![invite](https://f.cloud.github.com/assets/2692810/464250/a6895632-b5d0-11e2-8cd5-4f0af7fd4f16.png)
+![invite](https://f.cloud.github.com/assets/2692810/498901/f89d30d4-bc23-11e2-9ee6-56ecc662f46a.png)
 * share/invite icon will create a popout window
 
 ### WebRTC
-![invite](https://f.cloud.github.com/assets/2692810/461180/fb70d304-b432-11e2-8fa5-2900a292af6b.png)
+![invite](https://f.cloud.github.com/assets/2692810/498904/2044c732-bc24-11e2-9336-26b131a655ac.png)
 
 ### Chat
-![chat](https://f.cloud.github.com/assets/2692810/461200/426aff6e-b433-11e2-87d5-f57fd9102388.png)
+![chat](https://f.cloud.github.com/assets/2692810/498905/2e39dea4-bc24-11e2-9a0f-02b11f3fb0d3.png)
 
 ### Participants
 ![participants](https://f.cloud.github.com/assets/2692810/498843/91f9cbe6-bc21-11e2-90d2-8dd5b1778fda.png)
@@ -103,7 +103,7 @@
 * participant avatar has 2px border with their color
 
 ### Drag
-![drag](https://f.cloud.github.com/assets/2692810/461202/668b6d66-b433-11e2-8ba4-3348f6d2d32c.png)
+![drag](https://f.cloud.github.com/assets/2692810/498915/3fc7cffa-bc24-11e2-9ef3-e374c36604bc.png)
 * user can drag the dock to different sides of the browser chrome.
 * the sides of the browser chrome where the user can bring it to are highlighted.
 
