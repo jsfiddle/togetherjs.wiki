@@ -140,6 +140,7 @@
 * They can click "Change your name" and the name input field highlights so they can change it and press Enter or click outside of the input field to save it.
 
 ## Update avatar
+![update avatar](https://f.cloud.github.com/assets/2692810/498943/b52118d2-bc25-11e2-8a29-a7b72f06e1aa.png)
 ![update avatar](https://f.cloud.github.com/assets/2692810/461373/65d4e726-b438-11e2-9e76-5d72f93e75f2.png)
 ![update avatar](https://f.cloud.github.com/assets/2692810/461374/65ebc2de-b438-11e2-9b8f-dc3cf63b4a07.png)
 * User clicks "Update avatar" from dropdown menu, and a modal appears that says "Update avatar"
@@ -219,11 +220,11 @@
 
 
 ### Creator POV
-![creator pov of participant window](https://f.cloud.github.com/assets/2692810/467089/3b83a470-b66e-11e2-873a-b8fbd8cdfafe.png)
+![creator pov of participant window]((https://f.cloud.github.com/assets/2692810/498776/71700d06-bc1f-11e2-8fb3-c5ceb7c3ca97.png)
 * Admin/creator for the session has an option to remove the participant from the session.
 
 ### Participant POV
-![creator pov of participant window](https://f.cloud.github.com/assets/2692810/467095/5b2c0eca-b66e-11e2-8ce6-da4e6c644096.png)
+![creator pov of participant window](https://f.cloud.github.com/assets/2692810/498948/049dbdc0-bc26-11e2-8b7e-0a37be1db7ac.png)
 * Participant does not see an option/button to "remove another participant" in the participant window.
 
 ## Interactions
