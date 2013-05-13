@@ -98,7 +98,7 @@
 ![chat](https://f.cloud.github.com/assets/2692810/461200/426aff6e-b433-11e2-87d5-f57fd9102388.png)
 
 ### Participants
-![participants](https://f.cloud.github.com/assets/2692810/427994/6994cc42-adf7-11e2-9289-4326664e2552.png)
+![participants](https://f.cloud.github.com/assets/2692810/498843/91f9cbe6-bc21-11e2-90d2-8dd5b1778fda.png)
 * mouse-hover on avatars displays their name in a bubble
 * participant avatar has 2px border with their color
 
@@ -115,16 +115,15 @@
 * The WebRTC button creates a popout window, out of the browser chrome.
 
 ## Windows
-* Here is a baseline window, with the Title up top, a close button on the right.  Text in the middle, and action buttons at the bottom. ![window](https://f.cloud.github.com/assets/2692810/460124/4a52936c-b416-11e2-9588-238c560e6ff1.png)
+* Here is a baseline window, with the Title up top, a close button on the right.  Text in the middle, and action buttons at the bottom. ![window](https://f.cloud.github.com/assets/2692810/498846/a72016c4-bc21-11e2-9c40-06d268b8dc14.png)
 
 * Here is how window will animate when it's pressed to open: https://www.dropbox.com/s/orzlwc9u0c0zvyl/popout-animation.mov
-
 * Windows are used if user might/can multi-task
 * Windows: Invite, Chat, Participant, Audio Chat
 * Border radius is 4px
 
 ### Modals
-* Here is a baseline for a modal.  It has an overlay in the background with #000000 at opacity 0.7%: ![modal](https://f.cloud.github.com/assets/2692810/460138/ad64bb6a-b416-11e2-970d-ee56ef31211e.png)
+* Here is a baseline for a modal.  It has an overlay in the background with #000000 at opacity 0.7%: ![modal](https://f.cloud.github.com/assets/2692810/498845/a71f1936-bc21-11e2-8fea-b487f13c430c.png)
 
 * Modals are used to focus the user interaction
 * Modals: End Session, WalkThrough, Feedback, Update Avatar
