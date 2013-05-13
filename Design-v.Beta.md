@@ -120,8 +120,16 @@
 
 * Here is how window will animate when it's pressed to open: https://www.dropbox.com/s/orzlwc9u0c0zvyl/popout-animation.mov
 
+* Windows are used if user might/can multi-task
+* Windows: Invite, Chat, Participant, Audio Chat
+* Border radius is 4px
+
 ### Modals
 * Here is a baseline for a modal.  It has an overlay in the background with #000000 at opacity 0.7%: ![modal](https://f.cloud.github.com/assets/2692810/460138/ad64bb6a-b416-11e2-970d-ee56ef31211e.png)
+
+* Modals are used to focus the user interaction
+* Modals: End Session, WalkThrough, Feedback, Update Avatar
+* Border radius is 4px
 
 #Profile
 ## Mockup
@@ -145,10 +153,11 @@
 * If the user presses "Take photo", they're face appears in the screen on the left in the modal, and an icon appears to take the photo (a camera icon)
 
 ## Update color
-![update color](https://f.cloud.github.com/assets/2692810/461399/1ad9991e-b439-11e2-9913-6bd94490de68.png)
-* User clicks "Update color" from dropdown menu, and a modal appears that says "Update color"
+![update color](https://f.cloud.github.com/assets/2692810/369059/4c1f81ee-a2cf-11e2-841d-a9fbdeea5435.png)
+* User clicks "Update color" from dropdown menu, and a dropdown pointer appears that has color blocks
 * the menu goes away on click
-* user can select a color and hit Cancel or Save
+* once user hits color, the color is updated in the Menu as is the color next to 'Update Color'
+* Text should be "Update color
 
 ## Feedback
 ![update color](https://f.cloud.github.com/assets/2692810/461285/bbbc866a-b435-11e2-98cc-98dfb81aadec.png)
