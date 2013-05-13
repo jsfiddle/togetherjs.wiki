@@ -220,7 +220,7 @@
 
 
 ### Creator POV
-![creator pov of participant window]((https://f.cloud.github.com/assets/2692810/498776/71700d06-bc1f-11e2-8fb3-c5ceb7c3ca97.png)
+![creator pov of participant window](https://f.cloud.github.com/assets/2692810/498776/71700d06-bc1f-11e2-8fb3-c5ceb7c3ca97.png)
 * Admin/creator for the session has an option to remove the participant from the session.
 
 ### Participant POV
