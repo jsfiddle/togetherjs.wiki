@@ -53,7 +53,7 @@
 * In the middle of the modal is a screenshot of the Chat window.
 
 ### WebRTC Audio
-![webrtc](https://f.cloud.github.com/assets/2692810/498814/6c7c9bb0-bc20-11e2-807b-a3e009e9f700.png)
+![webrtc](https://f.cloud.github.com/assets/2692810/459817/1aa7da56-b40b-11e2-9f10-6c7f3a2e6691.png)
 * Header text: "Talk in real-time"
 * Text will say "If your browser supports it, click here to begin a live audio chat through TowTruck. Since this is an experimental feature, you can learn more here."
 * In the middle of the modal is a screenshot of the WebRTC window.
@@ -186,7 +186,7 @@
 
 #WebRTC Audio
 ## Mockup
-![webrtc](https://f.cloud.github.com/assets/2692810/461421/fc441a1e-b439-11e2-8bfc-4a656dd238af.png)
+![webrtc](https://f.cloud.github.com/assets/2692810/498814/6c7c9bb0-bc20-11e2-807b-a3e009e9f700.png)
 
 ## Windows
 ## Behaviors
