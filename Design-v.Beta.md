@@ -53,7 +53,7 @@
 * In the middle of the modal is a screenshot of the Chat window.
 
 ### WebRTC Audio
-![webrtc](https://f.cloud.github.com/assets/2692810/459817/1aa7da56-b40b-11e2-9f10-6c7f3a2e6691.png)
+![webrtc](https://f.cloud.github.com/assets/2692810/498814/6c7c9bb0-bc20-11e2-807b-a3e009e9f700.png)
 * Header text: "Talk in real-time"
 * Text will say "If your browser supports it, click here to begin a live audio chat through TowTruck. Since this is an experimental feature, you can learn more here."
 * In the middle of the modal is a screenshot of the WebRTC window.
@@ -78,8 +78,7 @@
 
 #Dock
 ## Mockup
-![dock](https://f.cloud.github.com/assets/2692810/460096/69be2622-b415-11e2-8ea8-90fcc8539edf.png)
-![dock with participants](https://f.cloud.github.com/assets/2692810/460097/69d651a2-b415-11e2-91d8-94e68d27cf55.png)
+![dock](https://f.cloud.github.com/assets/2692810/498744/e591c7c0-bc1e-11e2-9098-f8521ff078cd.png)
 
 ## Buttons
 ### Profile
@@ -134,7 +133,8 @@
 #Profile
 ## Mockup
 ### Menu
-![Profile](https://f.cloud.github.com/assets/2692810/461047/93b4018a-b42f-11e2-9408-81201e01eaea.png)
+![Profile](https://f.cloud.github.com/assets/2692810/498762/44689918-bc1f-11e2-8d5b-2c1c2cf316a8.png)
+![Profile](https://f.cloud.github.com/assets/2692810/498763/4468a3ae-bc1f-11e2-979c-327235d639e3.png)
 
 ## Update name
 * Here is how a user can update their name: https://www.dropbox.com/s/6na5zleq4nw48rz/towtruck-baseline.mov
@@ -167,13 +167,13 @@
 * Clicking the Help button starts up the Walkthrough again.
 
 ## End Session
-![end session](https://f.cloud.github.com/assets/2692810/461415/d865dc4a-b439-11e2-864d-0883959af4ec.png)
+![end session](https://f.cloud.github.com/assets/2692810/498751/1645ddc0-bc1f-11e2-8cd6-8fa1d9f4bfa8.png)
 * Clicking the End Session brings up a modal asking the user if they'd like to end the session.
 * the body copy will have some text that notifies the user that this will kick the other participants out of their TowTruck session too.
 
 #Invite
 ## Mockup
-![invite](https://f.cloud.github.com/assets/2692810/451605/d3ee32b2-b2b2-11e2-8615-7e5097775e8f.png)
+![invite](https://f.cloud.github.com/assets/2692810/498818/966a1cf4-bc20-11e2-8b4e-35d4773308eb.png)
 ## Window
 * The header text will say "Invite a friend"
 * Body copy will say "Share this link over IM or email:"
@@ -195,7 +195,7 @@
 
 #Chat
 ## Mockup
-![chat](https://f.cloud.github.com/assets/2692810/451619/5403ee9c-b2b3-11e2-8f61-34165c9b5ba5.png)
+![chat](https://f.cloud.github.com/assets/2692810/498781/85b65f5e-bc1f-11e2-9238-100b2e761f08.png)
 ![chat](https://f.cloud.github.com/assets/2692810/464260/a7abf248-b5d2-11e2-8407-5833064338f3.png)
 
 ## Windows
@@ -209,7 +209,7 @@
 
 #Participants
 ## Mockup
-![participant window](https://f.cloud.github.com/assets/2692810/467095/5b2c0eca-b66e-11e2-8ce6-da4e6c644096.png)
+![participant window](https://f.cloud.github.com/assets/2692810/498776/71700d06-bc1f-11e2-8fb3-c5ceb7c3ca97.png)
 
 ## Windows
 ## Behaviors
