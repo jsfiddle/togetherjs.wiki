@@ -244,6 +244,8 @@
 
 ## Behaviors
 ![participant states](https://f.cloud.github.com/assets/2692810/503382/68c72b5c-bcca-11e2-9295-2806e510b564.png)
+![participant states](https://f.cloud.github.com/assets/2692810/504208/055f98a4-bce0-11e2-8ec0-fae16778229c.png)
+![participant states](https://f.cloud.github.com/assets/2692810/504209/055e6740-bce0-11e2-9939-c75530d05d71.png)
 ![update color](https://f.cloud.github.com/assets/2692810/369228/c4ef8a4e-a2d2-11e2-859d-981461088d20.png)
 * Active - For an active participant on the same page as you - Their avatar in the dock will have an opacity of 1. Their cursor + name opacity will be 1.
 * Idle - For an idle participant on the same page as you - Their avatar in the dock will have an opacity of 0.3, and it will have a small icon/badge on the lower right over their avatar that signifies they're idle. In addition, their cursor will have an opacity of 0.3 as will their name.
