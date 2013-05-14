@@ -1,0 +1,3 @@
+This is a list that will probably see a lot of bit rot, as people put up and take down experiments.  So keep that in mind.  But, some sites we've encountered:
+
+* http://alpha.jsfiddle.net/
