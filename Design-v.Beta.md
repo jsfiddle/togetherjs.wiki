@@ -257,7 +257,7 @@
 #Notifications
 ## Mockup
 ![notification](https://f.cloud.github.com/assets/2692810/498740/a90c6210-bc1e-11e2-8cad-acb4a698210e.png)
-![notification with buttons](https://f.cloud.github.com/assets/2692810/461412/a89da434-b439-11e2-8f6b-9f1105ec1cb6.png)
+![notification with buttons](https://f.cloud.github.com/assets/2692810/503272/97923a56-bcc7-11e2-8df7-9f3d8b1e4e42.png)
 
 ## Types
 ### Participant joins/exits the session
