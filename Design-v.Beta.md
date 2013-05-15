@@ -380,3 +380,13 @@
 * for the participants in the session, they will see a modal that will have header text that says "TowTruck session has ended" and body text that says "[user] has ended this TowTruck session.  If you would like to stay on the current page, please click [Continue] below.  Otherwise, close the browser window." with a [Continue] button in the modal.
 
 ## Interactions
+
+
+#Mobile UX
+![mobile 1](https://f.cloud.github.com/assets/2692810/509840/d915e8d0-bdb0-11e2-8b5a-e988e480cdaa.png)
+![mobile 2](https://f.cloud.github.com/assets/2692810/509839/d9105546-bdb0-11e2-97c5-f99276eaeec3.png)
+* Needs audio/beep notifications
+* Pulse click is on by default
+* Audio chat is on by default (till there is an off)
+* Dropbox wireframes/sketches: https://www.dropbox.com/s/u1lhsbkja93s392/towtruck-mobile-v1.pdf
+
