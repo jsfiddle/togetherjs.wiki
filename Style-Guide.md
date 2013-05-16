@@ -12,3 +12,6 @@
 * all gfx need to be @2x for retina displays.  Also, CSS needs to compensate for retina as well.
 * Person who starts the session is the "Creator"
 * Person who enters the session is the "Participant"
+
+## Text/Copy
+* Titles should start with an initial capital, but should not be title case (e.g., "End session" and not "End Session")
