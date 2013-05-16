@@ -19,6 +19,8 @@
 
 # Markup
 
+All classes and ids in TowTruck must be prefixed with `towtruck-`.
+
 There are four categories of windows:
 
 ### "Normal" windows
