@@ -142,3 +142,12 @@ Destructive; an action like end session, kick user, that is destructive in some 
 Cancel; perform no action: (looks like a link)
 
 ```<button class="towtruck-cancel">Cancel</button>```
+
+### Input
+
+There are only two inputs: the share link, and names.
+
+For these: `<input type="text" class="towtruck-share-link">` and `<input type="text" class="towtruck-name">`
+
+### Peer information
+
