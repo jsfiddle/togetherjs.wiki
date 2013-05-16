@@ -151,3 +151,31 @@ For these: `<input type="text" class="towtruck-share-link">` and `<input type="t
 
 ### Peer information
 
+When referring to a peer, use specific classes depending on the information:
+
+```html
+<!-- This will give the avatar with a colored border: -->
+<div class="towtruck-person"></div>
+<!-- The avatar, plus an overlay with the status of the person (idle/etc): -->
+<div class="towtruck-person towtruck-person-status"></div>
+<!-- Just the name: -->
+<span class="towtruck-person-name"></span>
+<!-- The name, maybe abbreviated (e.g., "me"): -->
+<span class="towtruck-person-name-abbrev"></span>
+<!-- Color the background of the box (and the foreground for contrast): -->
+<div class="towtruck-person-bgcolor"></div>
+<!-- Color the background and add a darkened color border: -->
+<div class="towtruck-person-swatch"></div>
+<!-- The name of the status: -->
+<span class="towtruck-person-status">(status goes here)</span>
+<!-- The name of the role (Creator or Participant): -->
+<span class="towtruck-person-role">(role goes here)</span>
+<!-- The URL where the person is at: -->
+<a class="towtruck-person-url" href="(replaced)">Not Replaced</a>
+<!-- The URL, with a replaced title: -->
+<a class="towtruck-person-url towtruck-person-url-title" href="(replaced)">(replaced)</a>
+```
+
+Additionally you can add the class name with `-self` to any element to style it for the current user (you *must* include the original classname too! Like `<div class="towtruck-person towtruck-person-self"></div>`)
+
+Note that there are no conditionals, e.g., to hide the URL when the person is at the same URL as you.
