@@ -383,3 +383,9 @@
 * Pulse click is on by default
 * Audio chat is on by default (till there is an off)
 * Dropbox wireframes/sketches: https://www.dropbox.com/s/u1lhsbkja93s392/towtruck-mobile-v1.pdf
+[user] receives a chat message from Bob.  They are planning to get a gift for their mom with their siblings for Mother's Day.  [user] taps the link in the  message.
+* [user] is then pushed to the Amazon site where Bob is looking at Fitness gifts for mom.  [user] is a the Join modal.  They see their avatar and name (which is set by default).  They also see who else is currently in the session.  And they see that WebRTC Audio is currently on when they entered the site.  They tap the Yes button to continue.
+* Now [user] is on the Amazon fitness list view on their mobile site.  There can be some hints of the user's color as highlights on the window chrome.  There will be audio notifications, such as a beep, when a new user joins or leaves.  Pulse tap is on by default.  Audio talk or chat is on by default too.  Their will be a "Path"-esque tool that will give the user the tools such as a walkie-talkie audiochat microphone.  They can end the session from here, see the participant avatars and turn on the sticky feature.
+* Notifications will slide in, to follow someone to a new page or if someone left/join the session (this will disappear after a few seconds)
+* There should be smaller cursors on the screen, as well as transparent cursors (this will be for the site as well - set to 70% opacity)
+* Feature buttons (such as sticky) will be states, and will turn off when used
