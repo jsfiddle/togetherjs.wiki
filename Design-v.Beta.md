@@ -64,6 +64,12 @@
 * Arrow animates to point to the part of the dock.
 * Mouse should have icon to show it's not actionable on the dock [#306](https://github.com/mozilla/towtruck/issues/306)
 
+#User joins session
+## Mockup
+![join modal](https://f.cloud.github.com/assets/2692810/514634/123f1008-be5d-11e2-82d8-3c5929063335.png)
+![join modal](https://f.cloud.github.com/assets/2692810/514633/123a9096-be5d-11e2-9f44-08ea42bdbd3e.png)
+
+
 #Dock
 ## Mockup
 ![dock](https://f.cloud.github.com/assets/2692810/503382/68c72b5c-bcca-11e2-9295-2806e510b564.png)
@@ -76,7 +82,7 @@
 * hitting the button creates a dropdown menu
 
 ### Invite
-![invite](https://f.cloud.github.com/assets/2692810/510103/243605b4-bdbd-11e2-8795-ec9fd4d46284.png)
+![invite](https://f.cloud.github.com/assets/2692810/514641/30874e86-be5d-11e2-94b2-608b8bce91fd.png)
 * share/invite icon will create a popout window
 
 ### WebRTC
