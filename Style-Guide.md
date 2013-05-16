@@ -129,19 +129,19 @@ Individual controls:
 
 Primary; what you would normally want to do: (blue)
 
-```<button class="towtruck-primary">Normal action</button>```
+`<button class="towtruck-primary">Normal action</button>`
 
 Secondary; an *action* (i.e., does something), but not the normal action: (grey)
 
-```<button class="towtruck-default">Secondary action</button>```
+`<button class="towtruck-default">Secondary action</button>`
 
 Destructive; an action like end session, kick user, that is destructive in some sense: (red)
 
-```<button class="towtruck-destructive">Something that ends something</button>```
+`<button class="towtruck-destructive">Something that ends something</button>`
 
 Cancel; perform no action: (looks like a link)
 
-```<button class="towtruck-cancel">Cancel</button>```
+`<button class="towtruck-cancel">Cancel</button>`
 
 ### Input
 
