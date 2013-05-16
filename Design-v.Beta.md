@@ -13,6 +13,9 @@
 * Person who starts the session is the "Creator"
 * Person who enters the session is the "Participant"
 
+## Use cases
+* kayak.com use case: https://www.dropbox.com/s/a21qtysxiu70uvs/kayak-usecase.mov
+
 #Walkthrough/Help
 ## Mockup
 ![Walkthrough](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
