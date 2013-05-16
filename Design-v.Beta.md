@@ -88,7 +88,7 @@
 * hitting the button creates a dropdown menu
 
 ### Invite
-![invite](https://f.cloud.github.com/assets/2692810/498901/f89d30d4-bc23-11e2-9ee6-56ecc662f46a.png)
+![invite](https://f.cloud.github.com/assets/2692810/510103/243605b4-bdbd-11e2-8795-ec9fd4d46284.png)
 * share/invite icon will create a popout window
 
 ### WebRTC
@@ -389,4 +389,3 @@
 * Pulse click is on by default
 * Audio chat is on by default (till there is an off)
 * Dropbox wireframes/sketches: https://www.dropbox.com/s/u1lhsbkja93s392/towtruck-mobile-v1.pdf
-
