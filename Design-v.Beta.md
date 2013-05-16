@@ -224,7 +224,7 @@
 * Admin/creator for the session has an option to remove the participant from the session.
 
 ### Participant POV
-![creator pov of participant window](https://f.cloud.github.com/assets/2692810/498948/049dbdc0-bc26-11e2-8b7e-0a37be1db7ac.png)
+![creator pov of participant window](https://f.cloud.github.com/assets/2692810/510105/3e006926-bdbd-11e2-97f9-cc206362440f.png)
 * Participant does not see an option/button to "remove another participant" in the participant window.
 
 ## Interactions
