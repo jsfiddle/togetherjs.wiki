@@ -77,7 +77,7 @@
 ## Buttons
 ### Profile
 ![profile button](https://f.cloud.github.com/assets/2692810/537115/25dc7d4a-c168-11e2-9e3d-bea1ba2b9513.png)
-* your Profile avatar should have your participant color as a 2px border
+* your Profile avatar should have your participant color as small triangle in the upper right corner of the image box
 * there is a little triangle next to the avatar to signify there is a dropdown menu
 * hitting the button creates a dropdown menu
 
