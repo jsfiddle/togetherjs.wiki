@@ -67,16 +67,16 @@
 #User joins session
 ## Mockup
 ![join modal](https://f.cloud.github.com/assets/2692810/514634/123f1008-be5d-11e2-82d8-3c5929063335.png)
-![join modal](https://f.cloud.github.com/assets/2692810/514633/123a9096-be5d-11e2-9f44-08ea42bdbd3e.png)
+![join modal](https://f.cloud.github.com/assets/2692810/537130/52ab8406-c168-11e2-9e06-36f1158deae7.png)
 
 
 #Dock
 ## Mockup
-![dock](https://f.cloud.github.com/assets/2692810/503382/68c72b5c-bcca-11e2-9295-2806e510b564.png)
+![dock](https://f.cloud.github.com/assets/2692810/537114/25d85bca-c168-11e2-88cb-a8f670da5223.png)
 
 ## Buttons
 ### Profile
-![profile button](https://f.cloud.github.com/assets/2692810/498899/e0131bd2-bc23-11e2-9e7b-a8e3f46c79e2.png)
+![profile button](https://f.cloud.github.com/assets/2692810/537115/25dc7d4a-c168-11e2-9e3d-bea1ba2b9513.png)
 * your Profile avatar should have your participant color as a 2px border
 * there is a little triangle next to the avatar to signify there is a dropdown menu
 * hitting the button creates a dropdown menu
