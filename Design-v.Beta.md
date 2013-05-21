@@ -337,6 +337,17 @@
 * If there's a chat notification, and the chat window is open, the notification appears inline in the chat window.
 * Inline notifications: ![inline notification](https://f.cloud.github.com/assets/2692810/431905/de7534da-ae96-11e2-87c1-9a4449737400.png)
 * Inline notification with actions: ![inline notification with action](https://f.cloud.github.com/assets/2692810/431904/de724cf2-ae96-11e2-85ff-746e2134b0fa.png)
+* Notifications always slide in at the top of the open window or near the top of the dock.  They slide in right above the top of open window if a window is open in the dock.  
+* Notification slides in at the same top edge of the dock if no window is open
+* Notification slides in at the top edge of the dock if the Profile menu is open, but beneath the menu
+* If a modal is open, the notification slides in beneath the overlay so the user is not interrupted in their flow, but they can see the notification
+* If a window is open, a notification slides in, and a second notification slides in on top of that one
+* Notifications that are Banners fade away.  Notifications that are Alerts have an action on them, like Follow or Nudge and do not fade away
+* If multiple notifications appear really fast, the last notification's text quickly changes and the notification pulses. The text says "There are 8 new notifications!"  and if the user clicks that notification, they're brought to the chat window.
+* The Chat icon will have a notification badge for any unread notifications.  Notifications are "read" if a user scrolls past them in the chat window or if they're interacted on.
+* If the Chat window is open, the notifications just appear inline in the chat window.
+* If the user closes a window and there are multiple notifications still stacked, they'll unfold and slide down.
+* If there are multiple notifications, and some of the notifications are Alerts, those notifications will stay until the user interacts with them.  If the Alert notifications are stacked when a window is open, the most recent will be on the top, and will disappear when the user acts on that notification.
 
 ## Interactions
 * If a user clicks a chat notification, it'll open up the chat window
