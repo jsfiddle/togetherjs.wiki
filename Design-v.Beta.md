@@ -341,10 +341,10 @@
 * Notification slides in at the same top edge of the dock if no window is open
 * Notification slides in at the top edge of the dock if the Profile menu is open, but beneath the menu
 * If a modal is open, the notification slides in beneath the overlay so the user is not interrupted in their flow, but they can see the notification
-* If a window is open, a notification slides in, and a second notification slides in on top of that one
+* If a window is open, a notification slides in, and a second notification slides in on top of that one ![inline notification with action](https://f.cloud.github.com/assets/2692810/545673/fd5c7320-c26b-11e2-8f63-833b70fd9952.jpg)
 * Notifications that are Banners fade away.  Notifications that are Alerts have an action on them, like Follow or Nudge and do not fade away
-* If multiple notifications appear really fast, the last notification's text quickly changes and the notification pulses. The text says "There are 8 new notifications!"  and if the user clicks that notification, they're brought to the chat window.
-* The Chat icon will have a notification badge for any unread notifications.  Notifications are "read" if a user scrolls past them in the chat window or if they're interacted on.
+* If multiple notifications appear really fast, the last notification's text quickly changes and the notification pulses. The text says "There are 8 new notifications!"  and if the user clicks that notification, they're brought to the chat window. [inline notification with action](https://f.cloud.github.com/assets/2692810/545675/fd6da992-c26b-11e2-8fe1-add1977d2fa2.jpg)
+* The Chat icon will have a notification badge for any unread notifications.  Notifications are "read" if a user scrolls past them in the chat window or if they're interacted on. [inline notification with action](https://f.cloud.github.com/assets/2692810/545674/fd59f398-c26b-11e2-8fb4-0bf05a00e6f5.jpg)
 * If the Chat window is open, the notifications just appear inline in the chat window.
 * If the user closes a window and there are multiple notifications still stacked, they'll unfold and slide down.
 * If there are multiple notifications, and some of the notifications are Alerts, those notifications will stay until the user interacts with them.  If the Alert notifications are stacked when a window is open, the most recent will be on the top, and will disappear when the user acts on that notification.
