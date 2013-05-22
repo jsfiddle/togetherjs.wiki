@@ -143,6 +143,8 @@ Cancel; perform no action: (looks like a link)
 
 `<button class="towtruck-cancel">Cancel</button>`
 
+`towtruck-cancel` applies the styling, but does not do anything.  To automatically dismiss whatever the button is contained in (menu, window, etc), add a `towtruck-dismiss` class as well.
+
 ### Input
 
 There are only two inputs: the share link, and names.
@@ -179,3 +181,13 @@ When referring to a peer, use specific classes depending on the information:
 Additionally you can add the class name with `-self` to any element to style it for the current user (you *must* include the original classname too! Like `<div class="towtruck-person towtruck-person-self"></div>`)
 
 Note that there are no conditionals, e.g., to hide the URL when the person is at the same URL as you.
+
+### Times
+
+Times should be formatted like:
+
+```
+<span class="towtruck-timestamp">
+  <span class="towtruck-time">HH:MM</span> <span class="towtruck-ampm">AM/PM</span>
+</span>
+```
