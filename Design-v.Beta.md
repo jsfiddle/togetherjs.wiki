@@ -6,14 +6,14 @@
 ![Walkthrough](https://f.cloud.github.com/assets/2692810/433540/1b8317d2-aed5-11e2-9e7f-264f1548220e.png)
 
 ### Intro
-![Intro](https://f.cloud.github.com/assets/2692810/459791/99738322-b40a-11e2-92af-3f205208f0e2.png)
+![Intro](https://f.cloud.github.com/assets/2692810/551731/145068e0-c332-11e2-9f3f-222b302b67fb.png)
 * Header text: "You are using TowTruck!"
 * Body text: "TowTruck is a Mozilla Labs service that makes it easy to collaborate in real-time on [site]."
 * Has the Vimeo Video
 * needs backup image if Vimeo video is not playing.
 
 ### Profile
-![Session Menu](https://f.cloud.github.com/assets/2692810/459810/09d18524-b40b-11e2-9ce1-2eccb76079d7.png)
+![Session Menu](https://f.cloud.github.com/assets/2692810/551730/144d60a0-c332-11e2-9bc4-4105c7200b11.png)
 * Header text: "Edit your Profile"
 * Body text: "You can edit your TowTruck name, avatar and user color here.  You can also end the TowTruck session here."
 * User enters their name here in an input field in the modal Walkthrough.
@@ -21,7 +21,7 @@
 * In the middle of the modal is a screenshot of the Menu.
 
 ### Invite
-![Invite](https://f.cloud.github.com/assets/2692810/459811/0b3c7b62-b40b-11e2-8e67-7cf4ecf9d04e.png)
+![Invite](https://f.cloud.github.com/assets/2692810/551732/145da708-c332-11e2-9c0e-2e80a726397f.png)
 * Header text: "Connect with friends"
 * Creator will see text that will say "Invite friends to the TowTruck session by clicking the share icon."
 * Participant will see text that will say "Add friends to the TowTruck session by clicking the share icon."
@@ -29,13 +29,13 @@
 * In the middle of the modal is a screenshot of the Invite window.
 
 ### Participants
-![Participants](https://f.cloud.github.com/assets/2692810/459812/0d88a88c-b40b-11e2-881b-648255933353.png)
+![Participants](https://f.cloud.github.com/assets/2692810/551733/14621d4c-c332-11e2-8b06-dddee4b5e1e4.png)
 * Header text: "See who's in the TowTruck session"
 * Body will say: "Friends who join your TowTruck session will appear here.  You can click their avatars to see more."
 * In the middle of the modal is a screenshot of the Participant window.
 
 ### Chat
-![Chat](https://f.cloud.github.com/assets/2692810/459814/11ef6226-b40b-11e2-8fb0-f359acd4c487.png)
+![Chat](https://f.cloud.github.com/assets/2692810/551735/1470266c-c332-11e2-9bc1-5a19c09d68b7.png)
 * Header text: "Chat with friends"
 * Text will say "When friends join your TowTruck session, you can chat with them here!"
 * In the middle of the modal is a screenshot of the Chat window.
@@ -45,9 +45,10 @@
 * Header text: "Talk in real-time"
 * Text will say "If your browser supports it, click here to begin a live audio chat through TowTruck. Since this is an experimental feature, you can learn more here."
 * In the middle of the modal is a screenshot of the WebRTC window.
+* Might not be in the Walkthrough (05.24.2013)
 
 ### Start
-![star](https://f.cloud.github.com/assets/2692810/459818/1d48abb4-b40b-11e2-8039-a74ed9dc4bbe.png)
+![star](https://f.cloud.github.com/assets/2692810/551734/1473ffda-c332-11e2-8243-eeff9568ff79.png)
 * Header text: "Start TowTruck"
 * Text will say "Alright, you're ready to use TowTruck! Now get collaborating on [site]!"
 
