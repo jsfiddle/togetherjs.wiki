@@ -69,7 +69,14 @@
 ## Mockup
 ![join modal](https://f.cloud.github.com/assets/2692810/514634/123f1008-be5d-11e2-82d8-3c5929063335.png)
 ![join modal](https://f.cloud.github.com/assets/2692810/537130/52ab8406-c168-11e2-9e06-36f1158deae7.png)
-
+* OR the flow might be the one below, which includes the Walkthrough
+![join modal](https://f.cloud.github.com/assets/2692810/551944/48f701ec-c339-11e2-8909-a584774b727f.png)
+![join modal](https://f.cloud.github.com/assets/2692810/551946/4bc4b612-c339-11e2-9fb1-e21cc55282b5.png)
+![join modal](https://f.cloud.github.com/assets/2692810/551948/4f09c970-c339-11e2-9eac-2cff443198c7.png)
+![join modal](https://f.cloud.github.com/assets/2692810/551949/52063a6e-c339-11e2-883f-5b97c593db42.png)
+![join modal](https://f.cloud.github.com/assets/2692810/551950/54732f0a-c339-11e2-93f8-0ef9383f02c2.png)
+![join modal](https://f.cloud.github.com/assets/2692810/551951/5952e6a0-c339-11e2-8b05-a6db2e56d108.png)
+![join modal](https://f.cloud.github.com/assets/2692810/551952/5c101aa2-c339-11e2-86fd-b418186f555b.png)
 
 #Dock
 ## Mockup
