@@ -192,6 +192,18 @@ TowTruckConfig_callToStart = function (callback) {
 
 In this example when `MyApp.onload()` is called, TowTruck will start to initialize itself.  Note that calling `TowTruck.reinitialize()` might be sufficient for your application's needs if it does a lot of setup after the page loads.
 
+## Invitation
+
+Sometimes instead of having the user invite someone to TowTruck you might want to handle the invitation internally in your app.  So typically when the person started TowTruck, you'd want to find some other person they want to collaborate with and send the TowTruck link to them.  To get at the TowTruck link:
+
+```js
+TowTruckConfig_on_ready = function () {
+  sendTowTruckURLToServer(TowTruck.shareUrl());
+};
+```
+
+If you call `TowTruck.shareUrl()` before TowTruck is initialized it will return `null`.
+
 ## Getting At The Innards
 
 You can still get at TowTruck, even if you can't rely on the internals not to change underneath you.  (You would be well recommended to deploy your own copy of the client if you do this stuff.)
