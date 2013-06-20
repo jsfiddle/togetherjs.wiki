@@ -43,6 +43,9 @@ TowTruck sessions are connected to the domain you start them on (specifically th
 
 As mentioned there are a few TowTruck configuration parameters.  In the future there will probably be more.  To see the exact list of settings and their defaults, look at `TowTruck._defaultConfiguration`.
 
+`TowTruckConfig_siteName`:
+    In the help screen the site is referred to.  By default the page title is used, but this is often over-specific.  The idea siteName is the name of your site.
+
 `TowTruckConfig_enableAnalytics`:
     During the TowTruck alpha we'd like to get some idea of who is using the project, and what clients/browsers users have, the native language of users, and maybe some stuff we haven't even thought of.  Setting this to `true` adds tracking when someone starts TowTruck; Google manages the analytics, but the results are contractually private to Mozilla.  The setting `TowTruckConfig_analyticsCode` is the analytics code that is used.
 
