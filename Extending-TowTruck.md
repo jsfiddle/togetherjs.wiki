@@ -2,7 +2,7 @@ This page documents some of the ways you can customize the TowTruck experience o
 
 ### Work in progress
 
-We're still working on this part, and your feedback is especially iportant.  We're using the [extending](https://github.com/mozilla/towtruck/issues?labels=extending&milestone=&page=1&state=open) label to categorize tickets related to this.  If you have a use case you'd like us to address, please [open a new issue](https://github.com/mozilla/towtruck/issues/new) and describe it – and don't be shy, if it's a problem that can be solved with the API we've already implemented we don't mind describing how to use it in detail in a ticket.
+We're still working on this part, and your feedback is especially important.  We're using the [extending](https://github.com/mozilla/towtruck/issues?labels=extending&milestone=&page=1&state=open) label to categorize tickets related to this.  If you have a use case you'd like us to address, please [open a new issue](https://github.com/mozilla/towtruck/issues/new) and describe it – and don't be shy, if it's a problem that can be solved with the API we've already implemented we don't mind describing how to use it in detail in a ticket.
 
 ### Configuring events
 
