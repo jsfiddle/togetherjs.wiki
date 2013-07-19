@@ -4,5 +4,4 @@ This is a list of libraries and plugins that use TowTruck (typically enabling To
 * Plugin for [Wordpress Admin](https://github.com/DerekMarcinyshyn/towtruck)
 * Plugin for [Laravel](http://bundles.laravel.com/bundle/towtruck)
 * Module for [Jamroom](https://github.com/Ultrajam/towtruck-jamroom)
-
 * [Addon for Chrome](https://github.com/zhuzhuor/TowTruck.crx) – also available on the [Chrome Store](https://chrome.google.com/webstore/detail/towtruckcrx/hpobkkanigldflmcoibaaflglopbacfj)
