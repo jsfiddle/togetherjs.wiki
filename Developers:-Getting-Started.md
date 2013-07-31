@@ -55,6 +55,15 @@ As mentioned there are a few TowTruck configuration parameters.  In the future t
 `TowTruckConfig_cloneClicks`:
     This is an experimental feature **that will probably be removed** (see [#75](https://github.com/mozilla/towtruck/issues/75)).  But if you want to play around you might find it amusing.  This setting should be a jQuery selector, and instead of just *showing* the other person a click, if the element clicked on matches this selector it will trigger an artificial click on the other user's browser.  For example, `TowTruckConfig_cloneClicks = ".tab"`
 
+`TowTruckConfig_siteName`:
+    This is the name of your site.  It defaults to the title of the page, but often a more abbreviated title is appropriate.  This is used in some help text.
+
+`TowTruckConfig_toolName`:
+    If you want to remove the "TowTruck" brand from the tool, you can rename it.  You should use a proper noun of some sort, like "Collaboration Tool", so that it fits into the text.
+
+`TowTruckConfig_enableShortcut`:
+    If you want to try TowTruck out on an application, but don't want to put up a "Start TowTruck" button, you can use `TowTruckConfig_enableShortcut = true` and then an event handler will be put into place that will start TowTruck when you hit **alt-T alt-T** (twice in a row!).  TowTruck will still automatically start when someone opens an invitation link.
+
 In the future we expect to include more configuration parameters, specifically so you can customize TowTruck to integrate with your site.  We'd very much like to get [feedback](https://docs.google.com/forms/d/1lVE7JyRo_tjakN0mLG1Cd9X9vseBX9wci153z9JcNEs/viewform) about what specifically in your site you'd like to integrate with TowTruck.
 
 ## Start TowTruck Button
