@@ -3,3 +3,5 @@ This is a list that will probably see a lot of bit rot, as people put up and tak
 * http://jsfiddle.net/
 * http://zoolicious.com/
 * http://hackurls.com/
+* http://thimble.webmaker.org/
+* http://www.ucodeme.com/
