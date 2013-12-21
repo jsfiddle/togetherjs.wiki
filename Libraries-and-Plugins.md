@@ -5,7 +5,7 @@ This is a list of libraries and plugins that use TogetherJS (typically enabling 
 * Plugin for [Wordpress (wp-togetherjs)](http://wordpress.org/plugins/wp-togetherjs/)
 * Plugin for [Joomla 2.5 and 3.1](http://www.herdboy.com/team-blog/item/collaborate-tools-for-websites)
 * Plugin for [Laravel](http://bundles.laravel.com/bundle/towtruck)
-* Module for [Jamroom](https://github.com/Ultrajam/towtruck-jamroom)
+* Module for [Jamroom](https://www.jamroom.net/ultrajam/networkmarket/108/together-mpl)
 * Extension for [Review Board](https://github.com/mikeconley/reviewboard_together) - ([video demo](http://www.youtube.com/watch?v=tEfbREmTBjc))
 * Example for [Tableau](http://bensullins.com/how-to-add-real-time-collaboration-to-tableau-server/)
 * [Addon for Chrome](https://github.com/zhuzhuor/TowTruck.crx) – also available on the [Chrome Store](https://chrome.google.com/webstore/detail/towtruckcrx/hpobkkanigldflmcoibaaflglopbacfj)
