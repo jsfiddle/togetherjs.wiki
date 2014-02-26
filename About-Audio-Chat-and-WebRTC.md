@@ -1,8 +1,6 @@
-The live audio chat is based on [WebRTC](http://www.webrtc.org/).  This is a very new technology, built into some new browsers.
+The live audio chat is based on [WebRTC](http://www.webrtc.org/).  This is a relatively new technology, built into [some new browsers](http://caniuse.com/rtcpeerconnection).
 
-To enable WebRTC both you and your collaborator need a new browser.  Right now, [Firefox Nightly](http://nightly.mozilla.org/) is supported, and we believe that the newest release of Chrome should work.
-
-Sometime in 2013 support for this should be available in new (non-experimental) versions of Firefox, Chrome, and both Firefox and Chrome for Android.
+To enable WebRTC both you and your collaborator need a supported browser.  As of early 2014 both the released versions of Firefox and Chrome should work, though we have not done thorough testing of the various released versions, and regressions are known to occur.
 
 To see a summary of outstanding issues that we know of with audio chat see [this page](https://github.com/mozilla/towtruck/issues?labels=rtc&milestone=&page=1&state=open).
 
