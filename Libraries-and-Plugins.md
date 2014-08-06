@@ -9,3 +9,4 @@ This is a list of libraries and plugins that use TogetherJS (typically enabling 
 * Extension for [Review Board](https://github.com/mikeconley/reviewboard_together) - ([video demo](http://www.youtube.com/watch?v=tEfbREmTBjc))
 * Example for [Tableau](http://bensullins.com/how-to-add-real-time-collaboration-to-tableau-server/)
 * [Addon for Chrome](https://github.com/zhuzhuor/TowTruck.crx) – also available on the [Chrome Store](https://chrome.google.com/webstore/detail/towtruckcrx/hpobkkanigldflmcoibaaflglopbacfj)
+* Built-in (but optional) feature in [Tiki Wiki CMS Groupware] (https://doc.tiki.org/PluginTogether). Only a few features for now, but the goal is to deploy to all features, and [Tiki is the Free/Libre/Open Source Web Application with the most built-in features] (https://tiki.org/FLOSS+Web+Application+with+the+most+built-in+features). Self-hosting of TogetherJS is planned in [Tiki Suite] (https://suite.tiki.org/Tiki+Suite).
