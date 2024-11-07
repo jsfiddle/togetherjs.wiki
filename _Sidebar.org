@@ -1,3 +1,0 @@
-this.props.value  == 0
-
-1$>=<$>
